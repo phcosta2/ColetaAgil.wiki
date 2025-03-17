@@ -29,9 +29,9 @@
 
 **Estrutura de Pastas do Produto:**
 
-No próprio repositório do projeto na aba wiki, cade página será referente a cada entrega solicitada nas matérias de Engenharia de Software e Gestão de Projetos
+No próprio repositório do projeto na aba wiki, cada página será referente a cada entrega solicitada nas matérias de Engenharia de Software e Gestão de Projetos
 
-- [Home](https://github.com/ThePlano/PixGuard/wiki): Introdução ao nosso projeto 
+- [Home](https://github.com/phcosta2/ColetaAgil/wiki): Introdução ao nosso projeto 
 - [Canvas](https://github.com/ThePlano/PixGuard/wiki/Canvas) : Entrega 1 - CANVAS de Projeto - Data: 20 fev. 2025
 - [Manual de Configuração](https://github.com/ThePlano/PixGuard/wiki/Manual-de-Configura%C3%A7%C3%A3o): Entrega 2 - Plano de Gestão de Configuração de Software - GCS - Data: 7 abr. 2025
 - [Planejamento de Projetos](https://github.com/ThePlano/PixGuard/wiki/Planejamento-de-Projetos): Entrega 3 - Planejamento de Projeto - Data: 7 abr. 2025
@@ -48,14 +48,14 @@ No próprio repositório do projeto na aba wiki, cade página será referente a 
 
 ## Regras para Controle de Mudanças e Versionamento dos IC's
 
-**Versionamento Semântico (SemVer)**: Usar a convenção de versionamento semântico (major.minor.patch) segundo a documentação do [semver](https://semver.org/lang/pt-BR/)<br>
-**Commit, Pull e Merge Requests**:
+**Versionamento Semântico (SemVer)**: Usar a convenção de versionamento semântico (major.minor.patch) assim como constado na documentação do [semver](https://semver.org/lang/pt-BR/)<br>
+**Commit, Pull e Pull/Merge Requests**:
 1. Todo commit deve conter mensagens do que foi realizado sendo claras e descritivas.
 2. Pull requests podem ser feitos a qualquer momento para compartilhar um código, porém caso ele seja integrado na branch principal, ou deprecado ele deve ser removido para manter a árvore de alterações limpas.
-3. Merge requests podem ser aprovados apenas após a conclusão de um pipeline e revisado por um desenvolvedor especialista
+3. Pull/Merge Requests podem ser aprovados apenas após a conclusão de um pipeline e revisado por um desenvolvedor especialista
 
-**Versionamento Documental**: Adotar a convenção de versionamento semântico (major.minor.patch) ao lado do subheader da página, onde:
+**Versionamento Documental**: Adotar a convenção de versionamento semântico (major.minor.patch) ao lado do header da página, onde:
 
-- Major: Indicado para remodelações completas ou parciais de um texto, incluindo correções significativas no fluxo ou estrutura.
-- Minor: Utilizado para ajustes menores ou para incrementar o fluxo principal do documento.
-- Patch: Exclusivamente para correções de escrita, como erros gramaticais, ortográficos ou de digitação.
+- Major: Trocando quando é necessário realizar remodelações de estrutura de texto (alteração no fluxo)
+- Minor: Trocando quando é necessário  incrementar o fluxo do documento, sem perder seu sentido anterior.
+- Patch: Trocando quando é necessário realizar correções de escrita, como erros gramaticais, ortográficos ou de digitação.
