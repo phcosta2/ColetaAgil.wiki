@@ -37,7 +37,7 @@ No próprio repositório do projeto, na aba Wiki, cada página corresponderá a 
 - [Planejamento de Projetos (GP)](https://github.com/phcosta2/ColetaAgil/wiki/Planejamento-de-Projeto): Entrega 3 - Planejamento de Projeto - Data: 7 abr. 2025
 - [Modelagem de Software Orientada a Serviços (SW)](https://github.com/phcosta2/ColetaAgil/wiki/Modelagem-de-Software-Orientada-a-Servi%C3%A7os): Entrega 4 - Engenharia de Software Orientada a Serviços - Fase de Modelagem - Data: 21 mar. 2025
 
-**Estrutura de Pastas do Projeto (Documentação):**
+**Estrutura de Pastas do Projeto (Documentação de Versões):**
 
 Na página inicial, cada alteração relacionada a imagens e fluxos será organizada em pastas por entrega. Cada pasta conterá os artefatos nomeados conforme sua versão.
 
