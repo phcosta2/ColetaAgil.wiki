@@ -27,7 +27,7 @@
 
 ## 3. Regras para Organização dos IC's no Repositório do Projeto
 
-**Estrutura de Pastas do Produto:**
+**Estrutura de Pastas do Projeto (Wiki):**
 
 No próprio repositório do projeto, na aba Wiki, cada página corresponderá a uma entrega solicitada nas disciplinas de Engenharia de Software (ES) e Gestão de Projetos (GP). A sigla ao final do nome da página indicará a disciplina à qual a entrega se refere.
 
