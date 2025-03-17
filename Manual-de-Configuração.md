@@ -29,22 +29,22 @@
 
 **Estrutura de Pastas do Produto:**
 
-No próprio repositório do projeto na aba wiki, cada página será referente a cada entrega solicitada nas matérias de Engenharia de Software e Gestão de Projetos
+No próprio repositório do projeto, na aba Wiki, cada página corresponderá a uma entrega solicitada nas disciplinas de Engenharia de Software (ES) e Gestão de Projetos (GP). A sigla ao final do nome da página indicará a disciplina à qual a entrega se refere.
 
 - [Home](https://github.com/phcosta2/ColetaAgil/wiki): Introdução ao nosso projeto 
-- [Canvas](https://github.com/ThePlano/PixGuard/wiki/Canvas) : Entrega 1 - CANVAS de Projeto - Data: 20 fev. 2025
-- [Manual de Configuração](https://github.com/ThePlano/PixGuard/wiki/Manual-de-Configura%C3%A7%C3%A3o): Entrega 2 - Plano de Gestão de Configuração de Software - GCS - Data: 7 abr. 2025
-- [Planejamento de Projetos](https://github.com/ThePlano/PixGuard/wiki/Planejamento-de-Projetos): Entrega 3 - Planejamento de Projeto - Data: 7 abr. 2025
-- [Modelagem de Software Orientada a Serviços](https://github.com/ThePlano/PixGuard/wiki/Modelagem-de-Software-Orientada-a-Servi%C3%A7os): Entrega 4 - Engenharia de Software Orientada a Serviços - Fase de Modelagem - Data: 21 mar. 2025
+- [Canva (GP)](https://github.com/phcosta2/ColetaAgil/wiki/Canva) : Entrega 1 - CANVAS de Projeto - Data: 20 fev. 2025
+- [Manual de Configuração (GP)](https://github.com/phcosta2/ColetaAgil/wiki/Manual-de-Configura%C3%A7%C3%A3o): Entrega 2 - Plano de Gestão de Configuração de Software - GCS - Data: 7 abr. 2025
+- [Planejamento de Projetos (GP)](https://github.com/phcosta2/ColetaAgil/wiki/Planejamento-de-Projeto): Entrega 3 - Planejamento de Projeto - Data: 7 abr. 2025
+- [Modelagem de Software Orientada a Serviços (SW)](https://github.com/phcosta2/ColetaAgil/wiki/Modelagem-de-Software-Orientada-a-Servi%C3%A7os): Entrega 4 - Engenharia de Software Orientada a Serviços - Fase de Modelagem - Data: 21 mar. 2025
 
-**Estrutura de Pastas do Projeto (Código):**
+**Estrutura de Pastas do Projeto (Documentação):**
 
-- `src/` - Contém o código-fonte do projeto.
-- `docs/` - Contém a documentação do projeto.
-- `build/` - Contém artefatos gerados no processo de build.
-- `config/` - Contém arquivos de configuração do projeto.
-- `CHANGELOG.md:` Contém as alterações de cada versão de forma resumida com base no documento [keepachangelog](https://keepachangelog.com/en/1.1.0/)
-- `README.md:` Cada repositório deve conter um arquivo README.md com instruções claras de como configurar, rodar e contribuir no projeto.
+Na página inicial, cada alteração relacionada a imagens e fluxos será organizada em pastas por entrega. Cada pasta conterá os artefatos nomeados conforme sua versão.
+
+- `Entrega 1 (GP)/` - Contém os artefatos de cada versão do canva alterada até o presente momento.
+- `Entrega 3 (GP)/` - Contém os artefatos de cada versão do planejamento de projeto alterada até o presente momento.
+- `Entrega 4 (SW)/` - Contém os artefatos de cada versão de engenharia de software orientada a serviços alterada até o presente momento.
+- `README.md:` Contém uma breve descrição da finalidade deste repositório.
 
 ## 4. Regras para Controle de Mudanças e Versionamento dos IC's
 
