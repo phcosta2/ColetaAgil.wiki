@@ -3,7 +3,7 @@
 ***
 
 
-## Itens de configuração (IC's) do seu projeto
+## 1. Itens de configuração (IC's) do seu projeto
 
 1. **Código fonte** (todos os arquivos de código do projeto).<br>
 2. **Documentação** (como documentos técnicos, guias de uso , README.md, CHANGELOG, WIKI).<br>
@@ -12,7 +12,7 @@
 5. **Dependências externas** (como arquivos package.json e libs externas (exemplo: mbedtls)).<br>
 6. **Artefatos de build** (arquivos gerados após o processo de build, (exemplo: .jar, .exe, .bin, .elf)).<br>
 
-## Diretrizes para Identificação dos IC's do Projeto
+## 2. Diretrizes para Identificação dos IC's do Projeto
 **Produto**:
 
 1. **Abas**: Cada projeto possui uma aba correspondente ao conteúdo solicitado na entrega das matérias. Por exemplo: na "Entrega 3 - Planejamento de Projetos", haverá a página "Planejamento de Projetos".
@@ -25,7 +25,7 @@
 2. **Branches no Git**: Ultilizar nraches para desenvolvimento de novas features, correções ou melhorias, depois serão emrgeadas na branch principal (main) <br>
 3. **Tags no Git**: Utilizar tags para identificar versões importantes, alterando seu MAJOR,MINOR e PATCH segundo a documentação do [semver](https://semver.org/lang/pt-BR/)<br>
 
-## Regras para Organização dos IC's no Repositório do Projeto
+## 3. Regras para Organização dos IC's no Repositório do Projeto
 
 **Estrutura de Pastas do Produto:**
 
@@ -46,7 +46,7 @@ No próprio repositório do projeto na aba wiki, cada página será referente a 
 - `CHANGELOG.md:` Contém as alterações de cada versão de forma resumida com base no documento [keepachangelog](https://keepachangelog.com/en/1.1.0/)
 - `README.md:` Cada repositório deve conter um arquivo README.md com instruções claras de como configurar, rodar e contribuir no projeto.
 
-## Regras para Controle de Mudanças e Versionamento dos IC's
+## 4. Regras para Controle de Mudanças e Versionamento dos IC's
 
 **Versionamento Semântico (SemVer)**: Usar a convenção de versionamento semântico (major.minor.patch) assim como constado na documentação do [semver](https://semver.org/lang/pt-BR/)<br>
 **Commit, Pull e Pull/Merge Requests**:
