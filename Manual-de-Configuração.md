@@ -48,7 +48,7 @@ Na página inicial, cada alteração relacionada a imagens e fluxos será organi
 
 ## 4. Regras para Controle de Mudanças e Versionamento dos IC's
 
-**Versionamento Semântico (SemVer)**: Usar a convenção de versionamento semântico (major.minor.patch) assim como constado na documentação do [semver](https://semver.org/lang/pt-BR/)<br>
+**Versionamento Semântico (SemVer)**: Usar a convenção de versionamento semântico (major.minor.patch) assim como constado na documentação do [semver](https://semver.org/lang/pt-BR/).<br>
 
 **Versionamento Documental**: Adotar a convenção de versionamento semântico (major.minor.patch) ao lado do header da página, onde:
 
