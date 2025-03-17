@@ -49,10 +49,6 @@ Na página inicial, cada alteração relacionada a imagens e fluxos será organi
 ## 4. Regras para Controle de Mudanças e Versionamento dos IC's
 
 **Versionamento Semântico (SemVer)**: Usar a convenção de versionamento semântico (major.minor.patch) assim como constado na documentação do [semver](https://semver.org/lang/pt-BR/)<br>
-**Commit, Pull e Pull/Merge Requests**:
-1. Todo commit deve conter mensagens do que foi realizado sendo claras e descritivas.
-2. Pull requests podem ser feitos a qualquer momento para compartilhar um código, porém caso ele seja integrado na branch principal, ou deprecado ele deve ser removido para manter a árvore de alterações limpas.
-3. Pull/Merge Requests podem ser aprovados apenas após a conclusão de um pipeline e revisado por um desenvolvedor especialista
 
 **Versionamento Documental**: Adotar a convenção de versionamento semântico (major.minor.patch) ao lado do header da página, onde:
 
