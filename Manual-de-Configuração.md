@@ -5,8 +5,7 @@
 
 ## 1. Itens de configuração (IC's) do seu projeto
 
-1. **Código fonte** (todos os arquivos de código do projeto).<br>
-2. **Documentação** (como documentos técnicos, guias de uso , README.md, CHANGELOG, WIKI).<br>
+1. **Wiki** (como documentos técnicos, guias de uso , README.md, CHANGELOG, WIKI).<br>
 3. **Scripts** (scripts de automação, build ou de teste (exemplo: .gitingore, tasks.json, MAKEFILE.md)).<br>
 4. **Arquivos de configuração** (arquivos que definem parâmetros de ambientes(exemplo: .env, config.yaml, MAKEFILE.md).<br>
 5. **Dependências externas** (como arquivos package.json e libs externas (exemplo: mbedtls)).<br>
