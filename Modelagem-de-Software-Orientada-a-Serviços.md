@@ -12,7 +12,12 @@
 
 ![CASOS DE USO](https://github.com/phcosta2/ColetaAgil/blob/main/CASOSDEUSO(1.0.0).png)
 
-### 4. Regras de Negocio
+
+### 4. Tarefas
+
+
+
+### 5. Regras de Negocio
 
 RN01 - OS feedbacks serão fornecidos apenas por usuários logados no aplicativo
 
@@ -20,7 +25,7 @@ RN02 - O modelo poderá conduzir treinamento apenas nos momentos livre, isto é,
 
 RN03 - O modelo deve gerar um caminho seguindo todas as otimizações enviadas pelo governo (região, lixo, rota, finalidade)
 
-### 5. Requisitos não funcionais
+### 6. Requisitos não funcionais
 
 RNF01 - O modelo será realizado usando os algoritmos de colônia de formigas e busca Tabu (Restrição de algoritmo)
 
