@@ -10,6 +10,13 @@
 
 ### 3. Diagrama de Casos de Uso
 
+UC01: 
+
+UC02:
+
+UC03:
+
+
 ### 4. Regras de Negocio
 
 ### 5. Requisitos não funcionais
