@@ -58,7 +58,7 @@ RN03 - O modelo deve gerar um caminho seguindo todas as otimizações enviadas p
 
 RNF01 - O modelo será realizado usando os algoritmos de colônia de formigas e busca Tabu (Restrição de algoritmo)
 
-RNF02 - O aplicativo deve suportar o trafego de diversos colaboradores (Desempenho e Escalabilidade)
+RNF02 - O aplicativo deve suportar o trafego de pelo menos 1000 usuários simultâneos sem apresentar instabilidade (Desempenho e Escalabilidade)
 
 RNF03 - O modelo e o aplicativo devem estar disponível 99% do tempo (Confiabilidade)
 
