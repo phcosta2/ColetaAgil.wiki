@@ -15,6 +15,25 @@
 
 ### 4. Tarefas
 
+| Identificação | TAREFA-01: Enviar requisição de Coleta |
+| -- | -- |
+| **Função**| Enviar parâmetros de coleta para o modelo |
+| **Atores** | Governo , Modelo (Sistema) |
+| **Pré-condição** |  |
+| **Pós-condição** | Modelo realizará uma geração de rota |
+| Fluxo Principal | 1- O governo define parâmetros de coleta (região, tipo de lixo, volume de lixo coletado, posto de descarte do lixo, etc..).<br>2- O governo envia esses parametrôs de coleta para o sistema através de linha de código. |
+| Fluxo Alternativo | - |
+| Fluxo de Exceção | - |
+
+| Identificação | TAREFA-02: Gerar rota otimizada de coleta |
+| -- | -- |
+| **Função**| Gerar uma rota de coleta otimizada |
+| **Atores** | Governo , Modelo (Sistema) |
+| **Pré-condição** | Receber parâmetros de coleta do governo  |
+| **Pós-condição** | Envio de rota aos coletores |
+| Fluxo Principal | 1- O modelo interpreta os parametros recebidos.<br>2- O modelo aplica algoritmos de colônia de formigas e busca Tabu com base nos parametros recebidos. <br> 3 - O modelo gera uma rota genérica. 4 - o modelo reexecuta ciclos de treinamento em um intervalo de 30segundos e escolher a melhor rota |
+| Fluxo Alternativo | - |
+| Fluxo de Exceção | - |
 
 
 ### 5. Regras de Negocio
