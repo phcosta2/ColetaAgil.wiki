@@ -10,12 +10,7 @@
 
 ### 3. Diagrama de Casos de Uso
 
-UC01: 
-
-UC02:
-
-UC03:
-
+![CASOS DE USO](https://github.com/phcosta2/ColetaAgil/blob/main/CASOSDEUSO(1.0.0).png)
 
 ### 4. Regras de Negocio
 
