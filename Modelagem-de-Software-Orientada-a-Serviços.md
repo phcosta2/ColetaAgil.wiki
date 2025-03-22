@@ -87,11 +87,40 @@
 
 ### 5. Regras de Negocio
 
-RN01 - OS feedbacks serão fornecidos apenas por usuários logados no aplicativo
+1. RN01 - Restrição de Feedback
+* Os feedbacks sobre a coleta de lixo e o sistema só podem ser fornecidos por usuários que estejam logados no aplicativo.
 
-RN02 - O modelo poderá conduzir treinamento apenas nos momentos livre, isto é, quando feita uma solicitação de coleta ele deve parar seu treinamento e continuar
+* Caso um usuário tente enviar feedback sem estar autenticado, o sistema deverá exibir uma mensagem informando a necessidade de login.
 
-RN03 - O modelo deve gerar um caminho seguindo todas as otimizações enviadas pelo governo (região, lixo, rota, finalidade)
+2. RN02 - Prioridade do Modelo para Coletas
+* O modelo de inteligência do sistema poderá conduzir treinamentos apenas nos momentos livres, isto é enquanto não estiver no processo de coleta, assim como comtemplado no fluxo.
+
+* Sempre que uma nova solicitação de coleta for feita, o treinamento será interrompido imediatamente para que o modelo retome a execução da rota de coleta.
+
+* Após a conclusão da coleta, o treinamento será retomado.
+
+3. RN03 - Otimização de Rotas com Diretrizes Governamentais
+
+* O modelo de rotas deve considerar todas as otimizações enviadas pelos órgãos governamentais (região, tipo de lixo, rota, finalidade)
+
+* Caso novas otimizações sejam adicionadas pelo governo, o sistema deve ser capaz de incorporá-las automaticamente.
+
+4. RN04 - Acesso ao Waze e Recebimento da Rota de Coleta
+* O condutor deve ter acesso ao Waze para visualizar a rota de coleta.
+
+* A rota deve ser previamente definida e enviada ao aplicativo do condutor.
+
+5. RN05 - Integração com GPS para Atualização da Área Coletada
+* O sistema deve estar conectado ao GPS do veículo para atualizar automaticamente a área coletada.
+
+* Em caso de falha na atualização automática, o condutor deve ter a opção de marcar manualmente os pontos de coleta no sistema.
+
+6. RN06 - Monitoramento em Tempo Real da Coleta
+* O sistema deve permitir o acompanhamento em tempo real da coleta de lixo por meio da integração com o GPS.
+
+* O supervisor deve ter acesso ao status da coleta e ao progresso da rota.
+
+* Em caso de atrasos, bloqueios ou desvios, o sistema deve permitir intervenções para ajuste da rota.
 
 ### 6. Requisitos não funcionais
 
