@@ -19,7 +19,7 @@
 | -- | -- |
 | **Função**| Enviar parâmetros de coleta para o modelo |
 | **Atores** | Governo , Modelo (Sistema) |
-| **Pré-condição** |  |
+| **Pré-condição** | - |
 | **Pós-condição** | Modelo realizará uma geração de rota |
 | Fluxo Principal | 1 - O governo define parâmetros de coleta (região, tipo de lixo, volume de lixo coletado, posto de descarte do lixo, etc..).<br>2 - O governo envia esses parâmetros de coleta para o sistema através de linha de código. |
 | Fluxo Alternativo | - |
@@ -80,7 +80,7 @@
 | **Função**| Monitorar em tempo real o andamento da coleta de lixo e registrar o status da operação. |
 | **Atores** | Coletor, Modelo (Sistema), Governo. |
 | **Pré-condição** | O sistema deve estar conectado ao sensor de GPS do veículo de coleta |
-| **Pós-condição** |  |
+| **Pós-condição** | - |
 | Fluxo Principal | 1- O governo receberá atualizações (prompt do modelo) as áreas que o caminhão de coleta passou. |
 | Fluxo Alternativo | - |
 | Fluxo de Exceção | - |
@@ -89,7 +89,7 @@
 | -- | -- |
 | **Função**| Acessar o aplicativo |
 | **Atores** | Cidadão  (Aplicativo), Aplicativo |
-| **Pré-condição** |  |
+| **Pré-condição** | - |
 | **Pós-condição** | Acesso ao aplicativo |
 | Fluxo Principal | 1- O usuário instala e acessa o aplicativo. <br> 2 - O aplicativo solicitará o login através do gov.br. <br> 3 - O usuário clica no botão gov.br e acessara a API do gov.br <br> 4 - O usuário será redirecionado para uma janela da API gov.br e inserirá suas credenciais. <br> 5 - Após inserir login e senha a API validará com o servidor gov.br <br> 6 - Assim que validado a api gov.br fornecerá informações ao aplicativo (nome, sobrenome , CPF). <br> 7- O sistema providenciará acesso ao usuário.  <br> |
 | Fluxo Alternativo | - |
@@ -100,21 +100,40 @@
 | **Função**| Enviar feedbacks da coleta na região |
 | **Atores** | Cidadão  (Aplicativo), Aplicativo |
 | **Pré-condição** | Acesso ao aplicativo |
-| **Pós-condição** | |
+| **Pós-condição** | - |
 | Fluxo Principal | 1- O usuário acessa a opção "enviar feedback". <br> 2 - O aplicativo mostrará um formulário para o usuário preencher. <br> 3 - O usuáio preenche o formulário e envia <br> |
 | Fluxo Alternativo | - |
-| Fluxo de Exceção | |
+| Fluxo de Exceção | - |
 
 | Identificação | TAREFA-10: Receber formulário |
 | -- | -- |
 | **Função**| Receber a validar formulário |
 | **Atores** | Cidadão  (Aplicativo), Aplicativo |
 | **Pré-condição** | Receber formulário |
-| **Pós-condição** | |
+| **Pós-condição** | - |
 | Fluxo Principal | 1- Recebe o formulário do usuário. <br> 2 - Valida se há campos faltando. <br> 3 - Verifica contexto do formulário (região que foi enviada, local da ocorrência , etc.) |
 | Fluxo Alternativo | - |
 | Fluxo de Exceção | 2.1 - Se há campos faltando no formulário, o mesmo é descartado. <br> 3.1 - Se o contexto do formulário for inválido, o mesmo é descartado. |
 
+| Identificação | TAREFA-11: Treinar modelo |
+| -- | -- |
+| **Função**| Treinar o modelo |
+| **Atores** | Modelo, Aplicativo , Governo |
+| **Pré-condição** | - |
+| **Pós-condição** | - |
+| Fluxo Principal | 1- O modelo realizará treinamento constante com base nas possibilidades de rota . |
+| Fluxo Alternativo | 1- O modelo realizará treinamento constante com base nas possibilidades de rota .<br> 2- O modelo recebe dados do aplicativo. <br> 3 - O modelo adiciona essas variáveis e continua seu treinamento.. <br>  |
+| Fluxo de Exceção | 1.1 - O modelo recebe requisição de coleta do governo. <br> 2.1 - O modelo para seu treinamento e realiza o subfluxo de coleta de lixo. |
+
+| Identificação | TAREFA-12: Tratar dados do cliente |
+| -- | -- |
+| **Função**| Tratar dados do cliente  |
+| **Atores** | Modelo, Aplicativo |
+| **Pré-condição** | Recebimento do formulário do aplicativo |
+| **Pós-condição** | - |
+| Fluxo Principal | 1- O modelo recolherá dados do report do aplicativo e fará uma classificação da informação (muito lixo, pouco lixo acumulado) . 2 - O modelo incorporará essa variavél para seus futuros treinamentos. |
+| Fluxo Alternativo |  - |
+| Fluxo de Exceção | - |
 
 
 ### 5. Regras de Negocio
