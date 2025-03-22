@@ -30,8 +30,26 @@
 | **Critério 4** | O coletor pode confirmar o recebimento da rota e iniciar a coleta. |
 | **Critério 5** | Caso a rota não seja recebida, o coletor deve ser notificado de erro e ter a opção de tentar novamente. |
 
+| **Criterios de Aceitação** | HU03 - Como coletor de lixo, eu quero coletar o lixo nas áreas designadas para cumprir minhas tarefas e receber minha remuneração. |
+| -- | -- |
+| **Critério 1** | O coletor deve receber a rota de coleta via aplicativo ou sistema com informações detalhadas, como localização e horário. |
+| **Critério 2** |A rota de coleta deve ser atualizada em tempo real, caso haja alterações ou imprevistos. |
+| **Critério 3** | O coletor pode visualizar a rota em formato de mapa, com indicação clara dos pontos de coleta.  |
+| **Critério 4** | O coletor pode confirmar o recebimento da rota e iniciar a coleta. |
+| **Critério 5** | Caso a rota não seja recebida, o coletor deve ser notificado de erro e ter a opção de tentar novamente. |
+
 
 ## 2. Estimativa de Complexidade
+
+1. Calcular os Pontos não ajustados (PNA)
+
+| **Especificação** | **HU01 - Como governo, eu quero enviar requisições de coleta para o sistema com dados sobre a localização e quantidade de lixo para receber uma rota otimizada de coleta.** | **Valor**|
+| -- | -- | -- |
+| **Tipos de interação** | O governo serializa o pacote com as requisições de para o prompt do sistema, não há interface gráfica  | 2 |
+| **Regras de negócio** |RN03 - Otimização de Rotas com Diretrizes Governamentais , | 1 |
+| **Número de entidades manipuladas** | Governo e Sistema  | 2 |
+| **Dados a serem lidos, criados, atualizados e excluídos (CRUD create, read, update e
+delete)** | Seriam apenas criadas rotas uma única vez | 2 |
 
 
 
