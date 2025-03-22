@@ -85,6 +85,27 @@
 | Fluxo Alternativo | - |
 | Fluxo de Exceção | - |
 
+| Identificação | TAREFA-08: Acessar o aplicativo |
+| -- | -- |
+| **Função**| Acessar o aplicativo |
+| **Atores** | Cidadão  (Aplicativo), Aplicativo |
+| **Pré-condição** |  |
+| **Pós-condição** | Acesso ao aplicativo |
+| Fluxo Principal | 1- O usuário instala e acessa o aplicativo. <br> 2 - O aplicativo solicitará o login através do gov.br. <br> 3 - O usuário clica no botão gov.br e acessara a API do gov.br <br> 4 - O usuário será redirecionado para uma janela da API gov.br e inserirá suas credenciais. <br> 5 - Após inserir login e senha a API validará com o servidor gov.br <br> 6 - Assim que validado a api gov.br fornecerá informações ao aplicativo (nome, sobrenome , CPF). <br> 7- O sistema providenciará acesso ao usuário.  <br> |
+| Fluxo Alternativo | - |
+| Fluxo de Exceção | 4.1 - O usuário forneceu um login e sena incorretos para a API gov.br |
+
+| Identificação | TAREFA-09: Enviar formulário |
+| -- | -- |
+| **Função**| Enviar feedbacks da coleta na região |
+| **Atores** | Cidadão  (Aplicativo), Aplicativo |
+| **Pré-condição** | Acesso ao aplicativo |
+| **Pós-condição** | |
+| Fluxo Principal | 1- O usuário acessa a opção "enviar feedback". <br> 2 - O aplicativo mostrará um formulário para o usuário preencher. <br> 3 - O usuáio preenche o formulário e envia <br> |
+| Fluxo Alternativo | - |
+| Fluxo de Exceção | |
+
+
 ### 5. Regras de Negocio
 
 1. RN01 - Restrição de Feedback
