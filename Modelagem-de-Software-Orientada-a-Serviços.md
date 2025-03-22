@@ -130,4 +130,4 @@ RNF02 - O aplicativo deve suportar o trafego de pelo menos 1000 usuários simult
 
 RNF03 - O modelo e o aplicativo devem estar disponível 99% do tempo (Confiabilidade)
 
-RNF04 - O aplicativo deve se comunicar com a API gov.br para realização de login (Interoperabilidade)
+RNF04 - O aplicativo deve se comunicar com a API gov.br e waze para realização de login e enviar percurso respectivamente (Interoperabilidade)
