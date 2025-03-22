@@ -1,6 +1,6 @@
 # Planejamento de Projeto
 
-### 1. Backlog de Produto
+## 1. Backlog de Produto
 
 1. Histórias de usuário
 
@@ -14,26 +14,28 @@
 2. Critérios de aceitação
 
 
+| **Criterios de Aceitação** | HU01 - Como governo, eu quero enviar requisições de coleta para o sistema com dados sobre a localização e quantidade de lixo para receber uma rota otimizada de coleta. |
+| -- | -- |
+| **Critério 1** | O sistema deve permitir ao governo inserir dados como localização e quantidade de lixo para cada ponto de coleta. |
+| **Critério 2** | O sistema deve processar os dados e retornar uma rota otimizada, considerando tempo e recursos. |
+| **Critério 3** | A rota deve ser exibida de forma clara e compreensível para o governo.  |
+| **Critério 4** | O governo pode editar a requisição antes de enviá-la ao sistema. |
+| **Critério 5** | A requisição de coleta deve ser registrada no sistema com um número de identificação único. |
+
+| **Criterios de Aceitação** | HU02 - Como condutor da coleta de lixo, eu quero receber a rota de coleta via aplicativo Waze, para realizar o meu trabalho de forma eficiente. |
+| -- | -- |
+| **Critério 1** | O coletor deve receber a rota de coleta via aplicativo ou sistema com informações detalhadas, como localização e horário. |
+| **Critério 2** |A rota de coleta deve ser atualizada em tempo real, caso haja alterações ou imprevistos. |
+| **Critério 3** | O coletor pode visualizar a rota em formato de mapa, com indicação clara dos pontos de coleta.  |
+| **Critério 4** | O coletor pode confirmar o recebimento da rota e iniciar a coleta. |
+| **Critério 5** | Caso a rota não seja recebida, o coletor deve ser notificado de erro e ter a opção de tentar novamente. |
+
+
+## 2. Estimativa de Complexidade
 
 
 
-HU01 - Como governo, eu quero enviar requisições de coleta para o sistema para obter uma rota otimizada de coleta.
-Critérios de Aceitação:
 
-O sistema deve permitir ao governo inserir dados como localização e quantidade de lixo para cada ponto de coleta.
+## 3. Estimativa de esforço, prazo e custo
 
-O sistema deve processar os dados e retornar uma rota otimizada, considerando tempo e recursos.
-
-A rota deve ser exibida de forma clara e compreensível para o governo.
-
-O governo pode editar a requisição antes de enviá-la ao sistema.
-
-A requisição de coleta deve ser registrada no sistema com um número de identificação único.
-
-
-
-### 2. Estimativa de Complexidade
-
-### 3. Estimativa de esforço, prazo e custo
-
-### 4. Riscos do Projeto
+## 4. Riscos do Projeto
