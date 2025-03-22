@@ -48,8 +48,7 @@
 | **Tipos de interação** | O governo serializa o pacote com as requisições de para o prompt do sistema, não há interface gráfica  | 2 |
 | **Regras de negócio** |RN03 - Otimização de Rotas com Diretrizes Governamentais , | 1 |
 | **Número de entidades manipuladas** | Governo e Sistema  | 2 |
-| **Dados a serem lidos, criados, atualizados e excluídos (CRUD create, read, update e
-delete)** | Seriam apenas criadas rotas uma única vez | 2 |
+| **Dados a serem lidos, criados, atualizados e excluídos (CRUD create, read, update e delete)** | Seriam apenas criadas rotas uma única vez | 2 |
 
 
 
