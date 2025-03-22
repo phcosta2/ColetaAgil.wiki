@@ -154,7 +154,7 @@
 
 * O modelo de rotas deve considerar todas as otimizações enviadas pelos órgãos governamentais (região, tipo de lixo, rota, finalidade)
 
-* Caso novas otimizações sejam adicionadas pelo governo, o sistema deve ser capaz de incorporá-las automaticamente.
+* Caso novas otimizações sejam adicionadas pelo governo, o sistema deve ser capaz de incorporá-las.
 
 4. RN04 - Acesso ao Waze e Recebimento da Rota de Coleta
 * O condutor deve ter acesso ao Waze para visualizar a rota de coleta.
@@ -167,9 +167,9 @@
 * Em caso de falha na atualização automática, o condutor deve ter a opção de marcar manualmente os pontos de coleta no sistema.
 
 6. RN06 - Monitoramento em Tempo Real da Coleta
-* O sistema deve permitir o acompanhamento em tempo real da coleta de lixo por meio da integração com o GPS.
+* O sistema deve permitir o acompanhamento em tempo real da coleta de lixo por meio da integração com o Waze.
 
-* O supervisor deve ter acesso ao status da coleta e ao progresso da rota.
+* O governo terá acesso progresso da rota.
 
 * Em caso de atrasos, bloqueios ou desvios, o sistema deve permitir intervenções para ajuste da rota.
 
@@ -181,4 +181,4 @@ RNF02 - O aplicativo deve suportar o trafego de pelo menos 1000 usuários simult
 
 RNF03 - O modelo e o aplicativo devem estar disponível 99% do tempo (Confiabilidade)
 
-RNF04 - O aplicativo deve se comunicar com a API gov.br e waze para realização de login e enviar percurso respectivamente (Interoperabilidade)
+RNF04 - O aplicativo deve se comunicar com a API gov.br e Waze para realização de login e enviar percurso respectivamente (Interoperabilidade)
