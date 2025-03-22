@@ -105,6 +105,17 @@
 | Fluxo Alternativo | - |
 | Fluxo de Exceção | |
 
+| Identificação | TAREFA-10: Receber formulário |
+| -- | -- |
+| **Função**| Receber a validar formulário |
+| **Atores** | Cidadão  (Aplicativo), Aplicativo |
+| **Pré-condição** | Receber formulário |
+| **Pós-condição** | |
+| Fluxo Principal | 1- Recebe o formulário do usuário. <br> 2 - Valida se há campos faltando. <br> 3 - Verifica contexto do formulário (região que foi enviada, local da ocorrência , etc.) |
+| Fluxo Alternativo | - |
+| Fluxo de Exceção | 2.1 - Se há campos faltando no formulário, o mesmo é descartado. <br> 3.1 - Se o contexto do formulário for inválido, o mesmo é descartado. |
+
+
 
 ### 5. Regras de Negocio
 
