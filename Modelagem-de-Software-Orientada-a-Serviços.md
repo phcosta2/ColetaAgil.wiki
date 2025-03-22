@@ -21,7 +21,7 @@
 | **Atores** | Governo , Modelo (Sistema) |
 | **Pré-condição** |  |
 | **Pós-condição** | Modelo realizará uma geração de rota |
-| Fluxo Principal | 1- O governo define parâmetros de coleta (região, tipo de lixo, volume de lixo coletado, posto de descarte do lixo, etc..).<br>2- O governo envia esses parametrôs de coleta para o sistema através de linha de código. |
+| Fluxo Principal | 1 - O governo define parâmetros de coleta (região, tipo de lixo, volume de lixo coletado, posto de descarte do lixo, etc..).<br>2 - O governo envia esses parâmetros de coleta para o sistema através de linha de código. |
 | Fluxo Alternativo | - |
 | Fluxo de Exceção | - |
 
@@ -31,27 +31,27 @@
 | **Atores** | Governo , Modelo (Sistema) |
 | **Pré-condição** | Receber parâmetros de coleta do governo  |
 | **Pós-condição** | Envio de rota aos coletores |
-| Fluxo Principal | 1- O modelo interpreta os parametros recebidos.<br>2- O modelo aplica algoritmos de colônia de formigas e busca Tabu com base nos parametros recebidos. <br> 3 - O modelo gera uma rota genérica. <br> 4 - o modelo reexecuta ciclos de treinamento em um intervalo de 30segundos e escolher a melhor rota |
+| Fluxo Principal | 1 - O modelo interpreta os parâmetros recebidos.<br>2 - O modelo aplica algoritmos de colônia de formigas e busca Tabu com base nos parâmetros recebidos. <br> 3 - O modelo gera uma rota otimizada. |
 | Fluxo Alternativo | - |
 | Fluxo de Exceção | - |
 
 | Identificação | TAREFA-03: Recebimento de rota de coleta pelo waze |
 | -- | -- |
 | **Função**| Mostrar ao coletor a rota de coleta |
-| **Atores** | Coletor , Modelo (Sistema), API (Waze) |
-| **Pré-condição** | Gerar uma rota de coleta |
+| **Atores** | Coletor , Modelo (Sistema), API (Waze) e Waze |
+| **Pré-condição** | Gerar uma rota de coleta e API do Waze funcionando |
 | **Pós-condição** | Envio de rota aos coletores |
-| Fluxo Principal | 1- O modelo envia a rota de coleta para a API do waze.<br> 2- A API do waze recebe a rota e encaminha para o condutor <br> 3 - O modelo gera uma rota genérica.<br> 4 - o modelo reexecuta ciclos de treinamento em um intervalo de 30segundos e escolher a melhor rota |
+| Fluxo Principal | 1 - O modelo envia a rota de coleta para a API do Waze por serialização. <br> 2 - A API do Waze recebe a rota e encaminha para o condutor. <br> 3 - O condutor acessa o aplicativo do Waze e visualiza a rota. |
 | Fluxo Alternativo | - |
 | Fluxo de Exceção | - |
 
 | Identificação | TAREFA-04: Realizar rota de coleta |
 | -- | -- |
 | **Função**| Executar a rota de coleta de lixo conforme indicado pelo modelo. |
-| **Atores** | Coletor, API Waze. |
+| **Atores** | Coletor,  Waze. |
 | **Pré-condição** | O condutor deve ter acesso ao Waze e receber a rota de coleta previamente definida. |
 | **Pós-condição** | A coleta de lixo é realizada nos pontos designados, e o trajeto finaliza no local de descarte.  |
-| Fluxo Principal | 1- O condutor recebe a rota de coleta em seu aplicativo Waze.<br> 2- O condutor segue o trajeto indicado pelo Waze. <br>3 - Os pontos de coleta de lixo são marcados no mapa, e o destino final é o local de descarte. 4 - Durante a etapa de coleta rastreadores no mapa retornarão o local do caminhão atualmente e os pontos já coletados.<br> |
+| Fluxo Principal | 1- O condutor recebe a rota de coleta em seu aplicativo Waze.<br> 2- O condutor segue o trajeto indicado pelo Waze. <br>3 - Os pontos de coleta de lixo são marcados no mapa, e o destino final é o local de descarte dos resíduos. 4 - Durante a etapa de coleta rastreadores no mapa retornarão o local do caminhão atualmente e os pontos já coletados.<br> |
 | Fluxo Alternativo | - |
 | Fluxo de Exceção | - |
 
