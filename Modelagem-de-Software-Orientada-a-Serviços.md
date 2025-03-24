@@ -10,7 +10,7 @@
 
 ### 3. Diagrama de Casos de Uso
 
-![CASOS DE USO](https://github.com/phcosta2/ColetaAgil/blob/main/CASOSDEUSO(1.0.0).png)
+![CASOS DE USO](https://github.com/phcosta2/ColetaAgil/blob/main/CASOSDEUSO(2.0.0).png)
 
 
 ### 4. Tarefas
