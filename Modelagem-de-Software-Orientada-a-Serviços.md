@@ -14,38 +14,39 @@
 
 
 ### 4. Tarefas
-
+------------------------------------------------------------
 | Identificação | TAREFA-01: Acessar o aplicativo (Governo) |
 | -- | -- |
 | **Função**| Acessar o aplicativo com as credenciais governamentais |
 | **Atores** | Governo , Aplicativo |
 | **Pré-condição** | Possuir uma conta gov.br com credenciais governamentais |
 | **Pós-condição** | Acesso ao aplicativo com a interface de coleta |
-| Fluxo Principal | 1 - O governo define parâmetros de coleta (região, tipo de lixo, volume de lixo coletado, posto de descarte do lixo, etc..).<br>2 - O governo envia esses parâmetros de coleta para o sistema através de linha de código. |
-| Fluxo Alternativo | 5.1 - O usuário governamental inseriu as credenciais de acesso de usuário comum , considerar o fluxo Acessar o aplicativo (Usuário) |
-| Fluxo de Exceção | 5.1 - A API gov.br não encontrou esse usuário na base de dados governamentais |
+| Fluxo Principal | 1- O usuário governamental instala e acessa o aplicativo. <br> 2 - O aplicativo solicitará o login através do gov.br. <br> 3 - O usuário governamental clica no botão gov.br e acessara a API do gov.br <br> 4 - O usuário governamental será redirecionado para uma janela da API gov.br e inserirá suas credenciais. <br> 5 - Após inserir login e senha a API validará com o servidor gov.br <br> 6 - Assim que validado a api gov.br fornecerá informações ao aplicativo (nome, sobrenome , CPF). <br> 7- O sistema providenciará acesso ao usuário apenas para a interface de realizar coleta.  <br> |
+| Fluxo Alternativo | - |
+| Fluxo de Exceção | 5.1 - A API gov.br não encontrou essas credenciais na base de dados governamentais ou as credenciais não são de usuário governamental |
 
+------------------------------------------------------------
 | Identificação | TAREFA-02: Solicitar coleta |
 | -- | -- |
 | **Função**| Realizar uma solicitação de coleta lixo |
 | **Atores** | Governo , Aplicativo |
 | **Pré-condição** | Acesso ao aplicativo com credenciais governamentais  |
 | **Pós-condição** | Envio de requisição de coleta |
-| Fluxo Principal | 1 - O usuário governamental acessa a interface de solicitar coleta.| <br> |2 - O aplicativo enviará um formulário com alternativos. <br> 3 - O usuário governamental preenche e envia o formulário. <br> 4 - O aplicativo verifica se todos os dados foram inseridos.|
-| Fluxo Alternativo | 3.1 - O aplicativo verifica que há campos faltando no formulário e não permite o envio o formulário até que o usuário governamental
+| Fluxo Principal | 1 - O usuário governamental acessa a interface de solicitar coleta.| <br> |2 - O aplicativo enviará um formulário com alternativos. <br> 3 - O usuário governamental preenche e envia o formulário. <br> 4 - O aplicativo verifica se todos os dados foram inseridos. |
+| Fluxo Alternativo | 4.1 - O aplicativo verifica que há campos faltando no formulário e não permite o envio o formulário até que o usuário governamental
 preencha todos os campos |
 | Fluxo de Exceção | - |
-
-| Identificação | TAREFA-03: Compilar parâmetros |
+------------------------------------------------------------
+| Identificação | TAREFA-03: Compilar e Interpretar parâmetros |
 | -- | -- |
-| **Função**| Gerar uma rota de coleta otimizada |
+| **Função**| Compilar e interpretar os parâmetros recebido do usuário governamental pelo aplicativo para o modelo |
 | **Atores** | Aplicativo , Modelo (Sistema) |
-| **Pré-condição** | Receber parâmetros de coleta do governo  |
-| **Pós-condição** | Envio de rota aos coletores |
-| Fluxo Principal | 1- O usuário governamental instala e acessa o aplicativo. <br> 2 - O aplicativo solicitará o login através do gov.br. <br> 3 - O usuário governamental clica no botão gov.br e acessara a API do gov.br <br> 4 - O usuário governamental será redirecionado para uma janela da API gov.br e inserirá suas credenciais. <br> 5 - Após inserir login e senha a API validará com o servidor gov.br <br> 6 - Assim que validado a api gov.br fornecerá informações ao aplicativo (nome, sobrenome , CPF). <br> 7- O sistema providenciará acesso ao usuário apenas para a interface de realizar coleta.  <br> |
-| Fluxo Alternativo | 5.1 - O usuário governamental inseriu as credenciais de acesso de usuário comum , considerar o fluxo  |
-| Fluxo de Exceção | 5.1 - A API gov.br não encontrou esse usuário na base de dados governamentais |
-
+| **Pré-condição** | Receber parâmetros de coleta do usuário governamental |
+| **Pós-condição** | Conversão dos parâmetros para uma linguagem que o modelo entende |
+| Fluxo Principal | 1- O aplicativo converte os parâmetros recebidos da interface gráfica do mesmo para linguagem python. <br> 2 - O aplicativo empacota a mensagem compilada. <br> 3 - O aplicativo envia o pacote pela rede para o modelo. |
+| Fluxo Alternativo | - |
+| Fluxo de Exceção | - |
+------------------------------------------------------------
 
 | Identificação | TAREFA-03: Recebimento de rota de coleta pelo waze |
 | -- | -- |
