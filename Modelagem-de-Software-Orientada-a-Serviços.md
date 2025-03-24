@@ -6,7 +6,7 @@
 
 ### 2. Modelo TOBE
 
-![TOBE](https://github.com/phcosta2/ColetaAgil/blob/main/TOBE(1.1.0).png)
+![TOBE](https://github.com/phcosta2/ColetaAgil/blob/main/TOBE(2.0.0).png)
 
 ### 3. Diagrama de Casos de Uso
 
