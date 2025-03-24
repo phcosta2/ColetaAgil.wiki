@@ -21,23 +21,22 @@
 | **Atores** | Governo , Aplicativo |
 | **Pré-condição** | Possuir uma conta gov.br com credenciais governamentais |
 | **Pós-condição** | Acesso ao aplicativo com a interface de coleta |
-| Fluxo Principal | 1- O usuário governamental instala e acessa o aplicativo. <br> 2 - O aplicativo solicitará o login através do gov.br. <br> 3 - O usuário governamental clica no botão gov.br e acessara a API do gov.br <br> 4 - O usuário governamental será redirecionado para uma janela da API gov.br e inserirá suas credenciais. <br> 5 - Após inserir login e senha a API validará com o servidor gov.br <br> 6 - Assim que validado a api gov.br fornecerá informações ao aplicativo (nome, sobrenome , CPF). <br> 7- O sistema providenciará acesso ao usuário apenas para a interface de realizar coleta.  <br> |
+| Fluxo Principal | 1- O usuário governamental instala e acessa o aplicativo. <br> 2 - O aplicativo solicitará o login através do gov.br. <br> 3 - O usuário governamental clica no botão gov.br e acessara a API do gov.br <br> 4 - O usuário governamental será redirecionado para uma janela da API gov.br e inserirá suas credenciais. <br> 5 - Após inserir login e senha a API validará com o servidor gov.br <br> 6 - Assim que validado a API gov.br fornecerá informações ao aplicativo (nome, sobrenome , CPF). <br> 7- O sistema providenciará acesso ao usuário governamental apenas para a interface de realizar coleta.  <br> |
 | Fluxo Alternativo | - |
 | Fluxo de Exceção | 5.1 - A API gov.br não encontrou essas credenciais na base de dados governamentais ou as credenciais não são de usuário governamental |
 
 ------------------------------------------------------------
 | Identificação | TAREFA-02: Solicitar coleta |
 | -- | -- |
-| **Função**| Realizar uma solicitação de coleta lixo |
+| **Função**| Realizar uma solicitação customizada de coleta de lixo |
 | **Atores** | Governo , Aplicativo |
 | **Pré-condição** | Acesso ao aplicativo com credenciais governamentais  |
-| **Pós-condição** | Envio de requisição de coleta |
-| Fluxo Principal | 1 - O usuário governamental acessa a interface de solicitar coleta.| <br> |2 - O aplicativo enviará um formulário com alternativos. <br> 3 - O usuário governamental preenche e envia o formulário. <br> 4 - O aplicativo verifica se todos os dados foram inseridos. |
-| Fluxo Alternativo | 4.1 - O aplicativo verifica que há campos faltando no formulário e não permite o envio o formulário até que o usuário governamental
-preencha todos os campos |
+| **Pós-condição** | - |
+| Fluxo Principal | 1 - O usuário governamental acessa a interface " solicitar coleta ". <br> 2 - O aplicativo enviará um formulário de coleta com alternativas de customização (tipo de lixo, região, destino , etc...) e número de celular do coletor . <br> 3 - O usuário governamental preenche e envia o formulário. <br> 4 - O aplicativo verifica se todos os dados foram inseridos. <br> |
+| Fluxo Alternativo | 4.1 - O aplicativo verifica que há campos faltando no formulário e não permite o envio o formulário até que o usuário governamental preencha todos os campos |
 | Fluxo de Exceção | - |
 ------------------------------------------------------------
-| Identificação | TAREFA-03: Compilar e Interpretar parâmetros |
+| Identificação | TAREFA-03: Compilar parâmetros |
 | -- | -- |
 | **Função**| Compilar e interpretar os parâmetros recebido do usuário governamental pelo aplicativo para o modelo |
 | **Atores** | Aplicativo , Modelo (Sistema) |
@@ -48,21 +47,35 @@ preencha todos os campos |
 | Fluxo de Exceção | - |
 ------------------------------------------------------------
 
-| Identificação | TAREFA-03: Recebimento de rota de coleta pelo waze |
+| Identificação | TAREFA-04: Gerar rota otimizada de coleta |
 | -- | -- |
-| **Função**| Mostrar ao coletor a rota de coleta |
-| **Atores** | Coletor , Modelo (Sistema), API (Waze) e Waze |
-| **Pré-condição** | Gerar uma rota de coleta e API do Waze funcionando |
-| **Pós-condição** | Envio de rota aos coletores |
-| Fluxo Principal | 1 - O modelo envia a rota de coleta para a API do Waze por serialização. <br> 2 - A API do Waze recebe a rota e encaminha para o condutor. <br> 3 - O condutor acessa o aplicativo do Waze e visualiza a rota. |
+| **Função**| Gerar uma rota de coleta otimizada. |
+| **Atores** | Modelo, Waze, Aplicativo  |
+| **Pré-condição** | Recebimento de parâmetros compilados pelo aplicativo |
+| **Pós-condição** | Geração de rota otimizada |
+| Fluxo Principal | 1 - O modelo recebe o pacote de dados do aplicativo com os parâmetros desejados. <br> 2 - O modelo interpreta os dados de coleta e aplica o algoritmo de colônia de formigas e busca tabo para esses filtros. <br> 3 - O modelo gera uma rota otimizada de coleta. <br> 4 - O modelo comunica a rota para a API do Waze e repassa o número de celular do condutor. |
 | Fluxo Alternativo | - |
 | Fluxo de Exceção | - |
 
-| Identificação | TAREFA-04: Realizar rota de coleta |
+------------------------------------------------------------
+
+| Identificação | TAREFA-05: Mapear rota |
+| -- | -- |
+| **Função**| Mapear a rota de coleta no waze |
+| **Atores** | Modelo, Waze, Condutor |
+| **Pré-condição** | Receber informações a API do waze |
+| **Pós-condição** | Geração de mapa no Waze |
+| Fluxo Principal | 1 - O Waze recebe requisição de mensagem pela sua API. <br> 2 - O Waze interpreta a mensagem recebida. <br> 3 - O Waze monta o mapa e envia para o celular do condutor uma _push notification_. |
+| Fluxo Alternativo | - |
+| Fluxo de Exceção | - |
+
+------------------------------------------------------------
+
+| Identificação | TAREFA-06: Realizar rota de coleta |
 | -- | -- |
 | **Função**| Executar a rota de coleta de lixo conforme indicado pelo modelo. |
 | **Atores** | Coletor,  Waze. |
-| **Pré-condição** | O condutor deve ter acesso ao Waze e receber a rota de coleta previamente definida. |
+| **Pré-condição** | O condutor recebe o caminho a ser percorrido em seu celular por uma _push notification_. |
 | **Pós-condição** | A coleta de lixo é realizada nos pontos designados, e o trajeto finaliza no local de descarte.  |
 | Fluxo Principal | 1- O condutor recebe a rota de coleta em seu aplicativo Waze.<br> 2- O condutor segue o trajeto indicado pelo Waze. <br>3 - Os pontos de coleta de lixo são marcados no mapa, e o destino final é o local de descarte dos resíduos. 4 - Durante a etapa de coleta rastreadores no mapa retornarão o local do caminhão atualmente e os pontos já coletados.<br> |
 | Fluxo Alternativo | - |
