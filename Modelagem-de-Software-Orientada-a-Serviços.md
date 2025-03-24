@@ -65,51 +65,35 @@
 | **Atores** | Modelo, Waze, Condutor |
 | **Pré-condição** | Receber informações a API do waze |
 | **Pós-condição** | Geração de mapa no Waze |
-| Fluxo Principal | 1 - O Waze recebe requisição de mensagem pela sua API. <br> 2 - O Waze interpreta a mensagem recebida. <br> 3 - O Waze monta o mapa e envia para o celular do condutor uma _push notification_. |
+| Fluxo Principal | 1 - O Waze recebe requisição de mensagem pela sua API. <br> 2 - O Waze interpreta a mensagem recebida. <br> 3 - O Waze monta o mapa e envia para o celular do condutor e  uma _push notification_. |
 | Fluxo Alternativo | - |
 | Fluxo de Exceção | - |
 
 ------------------------------------------------------------
 
-| Identificação | TAREFA-06: Realizar rota de coleta |
+| Identificação | TAREFA-06: Realizar coleta |
 | -- | -- |
 | **Função**| Executar a rota de coleta de lixo conforme indicado pelo modelo. |
-| **Atores** | Coletor,  Waze. |
-| **Pré-condição** | O condutor recebe o caminho a ser percorrido em seu celular por uma _push notification_. |
-| **Pós-condição** | A coleta de lixo é realizada nos pontos designados, e o trajeto finaliza no local de descarte.  |
-| Fluxo Principal | 1- O condutor recebe a rota de coleta em seu aplicativo Waze.<br> 2- O condutor segue o trajeto indicado pelo Waze. <br>3 - Os pontos de coleta de lixo são marcados no mapa, e o destino final é o local de descarte dos resíduos. 4 - Durante a etapa de coleta rastreadores no mapa retornarão o local do caminhão atualmente e os pontos já coletados.<br> |
+| **Atores** | Coletor,  Waze , Aplicativo. |
+| **Pré-condição** | O condutor receber o caminho a ser percorrido em seu celular por uma _push notification_. |
+| **Pós-condição** | A coleta de lixo é realizada nos pontos designados e o trajeto finaliza no local de descarte.  |
+| Fluxo Principal | 1- O condutor clica na _push notification_ no seu celular.<br> 2- O celular abre o aplicativo do Waze já com a rota a ser seguida. <br> 3 - O condutor segue o caminho designado. 4 - Os coletores vão recolhendo os resíduos e colocando no caminhão de lixo enquanto o caminhão anda na rota. |
 | Fluxo Alternativo | - |
 | Fluxo de Exceção | - |
 
-| Identificação | TAREFA-05: Realizar rota de coleta |
-| -- | -- |
-| **Função**| Coletar o lixo nos pontos designados ao longo da rota de coleta. |
-| **Atores** | Coletor, API Waze |
-| **Pré-condição** | O veículo de coleta deve estar na rota designada, e os coletores devem estar preparados para realizar a coleta. |
-| **Pós-condição** | O lixo é coletado corretamente e transportado até o local de descarte.  |
-| Fluxo Principal | 1- O veículo de coleta chega ao ponto designado conforme indicado na rota.<br> 2- Os coletores recolhem os resíduos dos recipientes (lixeiras, contêineres, sacos). <br> 3 - O lixo é depositado no caminhão de coleta. <br>4 - O veículo segue para o próximo ponto de coleta até completar a rota.<br> 5 - Após a finalização da rota, o lixo é transportado ao local de descarte apropriado. |
-| Fluxo Alternativo |  2.1 - Caso um ponto de coleta não tenha lixo disponível, a equipe segue para o próximo ponto sem interrupções. |
-| Fluxo de Exceção | - |
+------------------------------------------------------------
 
-| Identificação | TAREFA-06: Atualizar em Tempo Real a Área Coletada |
+| Identificação | TAREFA-07: Informar rota de coleta |
 | -- | -- |
 | **Função**| Registrar automaticamente as áreas onde a coleta de lixo já foi realizada. |
-| **Atores** | Coletor, Modelo (Sistema), Governo. |
-| **Pré-condição** | O sistema deve estar conectado ao sensor de GPS do veículo de coleta |
-| **Pós-condição** | A área coletada é atualizada em tempo real no sistema, permitindo monitoramento e otimização da rota.  |
-| Fluxo Principal | 1- O veículo de coleta inicia a rota seguindo as direções do sistema de navegação.<br> 2- À medida que a equipe realiza a coleta nos pontos designados, o sistema identifica automaticamente os locais concluídos via GPS. |
+| **Atores** | Waze, Aplicativo. |
+| **Pré-condição** | Estar em rota de coleta não finalizada |
+| **Pós-condição** | A área coletada é atualizada em tempo real no aplicativo, enviando relatório dos pontos recolhidos.  |
+| Fluxo Principal | 1- O Waze envia através de sua API quais pontos de coleta o caminhão já passou .<br> 2- O aplicativo recebe informação dos pontos e exibe um fluxo de quais caminhos já passou e quais faltam. |
 | Fluxo Alternativo | - |
 | Fluxo de Exceção | - |
 
-| Identificação | TAREFA-07: Acompanhamento da Coleta de Lixo |
-| -- | -- |
-| **Função**| Monitorar em tempo real o andamento da coleta de lixo e registrar o status da operação. |
-| **Atores** | Coletor, Modelo (Sistema), Governo. |
-| **Pré-condição** | O sistema deve estar conectado ao sensor de GPS do veículo de coleta |
-| **Pós-condição** | - |
-| Fluxo Principal | 1- O governo receberá atualizações (prompt do modelo) as áreas que o caminhão de coleta passou. |
-| Fluxo Alternativo | - |
-| Fluxo de Exceção | - |
+------------------------------------------------------------
 
 | Identificação | TAREFA-08: Acessar o aplicativo |
 | -- | -- |
