@@ -101,19 +101,23 @@
 | **Atores** | Cidadão  (Aplicativo), Aplicativo |
 | **Pré-condição** | - |
 | **Pós-condição** | Acesso ao aplicativo |
-| Fluxo Principal | 1- O usuário instala e acessa o aplicativo. <br> 2 - O aplicativo solicitará o login através do gov.br. <br> 3 - O usuário clica no botão gov.br e acessara a API do gov.br <br> 4 - O usuário será redirecionado para uma janela da API gov.br e inserirá suas credenciais. <br> 5 - Após inserir login e senha a API validará com o servidor gov.br <br> 6 - Assim que validado a api gov.br fornecerá informações ao aplicativo (nome, sobrenome , CPF). <br> 7- O sistema providenciará acesso ao usuário.  <br> |
+| Fluxo Principal | 1- O usuário instala e acessa o aplicativo. <br> 2 - O aplicativo solicitará o login através do gov.br. <br> 3 - O usuário clica no botão gov.br e acessará a API do gov.br <br> 4 - O usuário será redirecionado para uma janela da API gov.br e inserirá suas credenciais. <br> 5 - Após inserir login e senha a API validará com o servidor gov.br <br> 6 - Assim que validado a api gov.br fornecerá informações ao aplicativo (nome, sobrenome , CPF). <br> 7- O sistema providenciará acesso a interface comum de usuário (feedback).  <br> |
 | Fluxo Alternativo | - |
-| Fluxo de Exceção | 4.1 - O usuário forneceu um login e sena incorretos para a API gov.br |
+| Fluxo de Exceção | 5.1 - A API gov.br não encontrou essas credenciais na base de dados governamentais ou as credenciais são de usuários governamentais |
+
+------------------------------------------------------------
 
 | Identificação | TAREFA-09: Enviar formulário |
 | -- | -- |
 | **Função**| Enviar feedbacks da coleta na região |
 | **Atores** | Cidadão  (Aplicativo), Aplicativo |
 | **Pré-condição** | Acesso ao aplicativo |
-| **Pós-condição** | - |
-| Fluxo Principal | 1- O usuário acessa a opção "enviar feedback". <br> 2 - O aplicativo mostrará um formulário para o usuário preencher. <br> 3 - O usuáio preenche o formulário e envia <br> |
+| **Pós-condição** | Enviar feedbacks para o aplicativo |
+| Fluxo Principal | 1- O usuário acessa a opção "enviar feedback". <br> 2 - O aplicativo mostrará um formulário para o usuário preencher. <br> 3 - O usuário preenche o formulário e envia. <br> |
 | Fluxo Alternativo | - |
 | Fluxo de Exceção | - |
+
+------------------------------------------------------------
 
 | Identificação | TAREFA-10: Receber formulário |
 | -- | -- |
@@ -125,6 +129,8 @@
 | Fluxo Alternativo | - |
 | Fluxo de Exceção | 2.1 - Se há campos faltando no formulário, o mesmo é descartado. <br> 3.1 - Se o contexto do formulário for inválido, o mesmo é descartado. |
 
+------------------------------------------------------------
+
 | Identificação | TAREFA-11: Treinar modelo |
 | -- | -- |
 | **Função**| Treinar o modelo |
@@ -134,6 +140,8 @@
 | Fluxo Principal | 1- O modelo realizará treinamento constante com base nas possibilidades de rota . |
 | Fluxo Alternativo | 1- O modelo realizará treinamento constante com base nas possibilidades de rota .<br> 2- O modelo recebe dados do aplicativo. <br> 3 - O modelo adiciona essas variáveis e continua seu treinamento.. <br>  |
 | Fluxo de Exceção | 1.1 - O modelo recebe requisição de coleta do governo. <br> 2.1 - O modelo para seu treinamento e realiza o subfluxo de coleta de lixo. |
+
+------------------------------------------------------------
 
 | Identificação | TAREFA-12: Tratar dados do cliente |
 | -- | -- |
@@ -145,6 +153,7 @@
 | Fluxo Alternativo |  - |
 | Fluxo de Exceção | - |
 
+------------------------------------------------------------
 
 ### 5. Regras de Negocio
 
