@@ -149,7 +149,7 @@
 | **Atores** | Modelo, Aplicativo |
 | **Pré-condição** | Recebimento do formulário do aplicativo |
 | **Pós-condição** | - |
-| Fluxo Principal | 1- O modelo recolherá dados do report do aplicativo e fará uma classificação da informação (muito lixo, pouco lixo acumulado) . 2 - O modelo incorporará essa variável para seus futuros treinamentos. |
+| Fluxo Principal | 1- O modelo recolherá dados do report do aplicativo e fará uma classificação da informação (muito lixo, pouco lixo acumulado) . <br> 2 - O modelo incorporará essa variável para seus futuros treinamentos. |
 | Fluxo Alternativo |  - |
 | Fluxo de Exceção | - |
 
