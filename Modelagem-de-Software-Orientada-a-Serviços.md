@@ -2,11 +2,11 @@
 
 ### 1. Modelo ASIS
 
-![ASIS](https://github.com/phcosta2/ColetaAgil/blob/main/ASIS-ASIS.drawio.png)
+![ASIS](https://github.com/phcosta2/ColetaAgil/blob/main/ASIS(2.0.0).png)
 
 ### 2. Modelo TOBE
 
-![TOBE](https://github.com/phcosta2/ColetaAgil/blob/main/TOBE(2.0.0).png)
+![TOBE](https://github.com/phcosta2/ColetaAgil/blob/main/TOBE(3.0.0).png)
 
 ### 3. Diagrama de Casos de Uso
 
