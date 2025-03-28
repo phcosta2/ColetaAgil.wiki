@@ -15,7 +15,7 @@
 
 ### 4. Tarefas
 ------------------------------------------------------------
-| Identificação | TAREFA-01: Acessar o aplicativo (Governo) |
+| Identificação | UC-01 e TAREFA-01: Acessar o aplicativo (Governo) |
 | -- | -- |
 | **Função**| Acessar o aplicativo com as credenciais governamentais |
 | **Atores** | Governo , Aplicativo |
@@ -26,7 +26,7 @@
 | Fluxo de Exceção | 5.1 - A API gov.br não encontrou essas credenciais na base de dados governamentais ou as credenciais não são de usuário governamental |
 
 ------------------------------------------------------------
-| Identificação | TAREFA-02: Solicitar coleta |
+| Identificação | UC- 02 e TAREFA-02: Solicitar coleta |
 | -- | -- |
 | **Função**| Realizar uma solicitação customizada de coleta de lixo |
 | **Atores** | Governo , Aplicativo |
@@ -59,7 +59,7 @@
 
 ------------------------------------------------------------
 
-| Identificação | TAREFA-05: Mapear rota |
+| Identificação | UC- 03 e TAREFA-05: Mapear rota |
 | -- | -- |
 | **Função**| Mapear a rota de coleta no waze |
 | **Atores** | Modelo, Waze, Condutor |
@@ -71,7 +71,7 @@
 
 ------------------------------------------------------------
 
-| Identificação | TAREFA-06: Realizar coleta |
+| Identificação | UC- 04 e TAREFA-06: Realizar coleta |
 | -- | -- |
 | **Função**| Executar a rota de coleta de lixo conforme indicado pelo modelo. |
 | **Atores** | Coletor,  Waze , Aplicativo. |
@@ -83,7 +83,7 @@
 
 ------------------------------------------------------------
 
-| Identificação | TAREFA-07: Informar rota de coleta |
+| Identificação | UC- 05 e TAREFA-07: Informar rota de coleta |
 | -- | -- |
 | **Função**| Registrar automaticamente as áreas onde a coleta de lixo já foi realizada. |
 | **Atores** | Waze, Aplicativo. |
@@ -95,7 +95,7 @@
 
 ------------------------------------------------------------
 
-| Identificação | TAREFA-08: Acessar o aplicativo |
+| Identificação | UC- 06 e TAREFA-08: Acessar o aplicativo (usuário comum) |
 | -- | -- |
 | **Função**| Acessar o aplicativo |
 | **Atores** | Cidadão  (Aplicativo), Aplicativo |
@@ -107,7 +107,7 @@
 
 ------------------------------------------------------------
 
-| Identificação | TAREFA-09: Enviar formulário |
+| Identificação | UC- 07 e TAREFA-09: Enviar formulário |
 | -- | -- |
 | **Função**| Enviar feedbacks da coleta na região |
 | **Atores** | Cidadão  (Aplicativo), Aplicativo |
