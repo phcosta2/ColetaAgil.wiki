@@ -46,12 +46,12 @@
 
 1. Calcular os Pontos não ajustados (PNA)
 
-| **Especificação** | **HU01 - Como governo, eu quero acessar o aplicativo com as credenciais governamentais para realizar coleta de lixo ou acompanhar um coleta..** | **Valor**|
-| -- | -- | -- |
-| **Tipos de interação** | O governo através de uma interface gráfica pode realizar uma coleta ou acompanhar uma já existente  | 3 |
-| **Regras de negócio** |RN03 - Otimização de Rotas com Diretrizes Governamentais , | 1 |
-| **Número de entidades manipuladas** | Governo e Sistema  | 2 |
-| **Dados a serem lidos, criados, atualizados e excluídos (CRUD create, read, update e delete)** | Seriam apenas criadas rotas uma única vez | 2 |
+| **Especificação** | **HU01 - Como governo, eu quero acessar o aplicativo com as credenciais governamentais para realizar coleta de lixo ou acompanhar um coleta..** |**Tipo** | **Valor** |
+| -- | -- | -- | -- |
+| **Tipos de interação** | O governo através de uma interface gráfica pode realizar uma coleta ou acompanhar uma já existente | Complexa | 3 |
+| **Regras de negócio** |RN03 - o usuário tem acesso ao conteúdo personalizado de acordo com seu tipo de usuário.<br> | Simples | 1 |
+| **Número de entidades manipuladas** | Governo e Aplicativo  | Média | 2 |
+| **Dados a serem lidos, criados, atualizados e excluídos (CRUD create, read, update e delete)** | leitura de dados passados pela API do gov.br | Média | 2 |
 
 
 
