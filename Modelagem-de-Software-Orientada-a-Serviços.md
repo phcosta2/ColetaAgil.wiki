@@ -171,11 +171,11 @@
 
 ### 6. Requisitos não funcionais
 
-* RNF01 - O sistema deve garantir a consistência e retomada de seu treinamento sem perder seu contexto
+* RNF01 - O sistema deve garantir a consistência e retomada de seu treinamento sem perder seu contexto ()
 
-* RNF02 – O treinamento do modelo e o feedback do usuário funcionam de forma assíncrona
+* RNF02 – O treinamento do modelo e o feedback do usuário funcionam de forma assíncrona ()
 
-* RNF03 - A validação prévia do formulário, será realizada automaticamente por um script em Python integrado no Backend do sistema
+* RNF03 - A validação prévia do formulário, será realizada automaticamente por um script em Python integrado no Backend do sistema (Restrição de linguagem)
 
 * RNF04 - O modelo será realizado usando os algoritmos de colônia de formigas e busca Tabu (Restrição de algoritmo)
 
@@ -185,8 +185,8 @@
 
 * RNF07 - O aplicativo deve se comunicar com a API gov.br e Waze para realização de login e enviar percurso respectivamente (Interoperabilidade)
 
-* RNF08 – O aplicativo deve possuir suporte multiplataformas 
+* RNF08 – O aplicativo deve possuir suporte multiplataformas (Interoperabilidade) 
 
-* RNF09 - Notificações Push devem ser enviadas ao condutar dentro de 1 minuto
+* RNF09 - Notificações Push devem ser enviadas ao condutar dentro de 1 minuto (Desempenho)
 
-* RNF10 - O sistema deve ser compatível com a API do gov.br para autenticação de usuários e com a API do Waze para geração de rotas.
+* RNF10 - O sistema deve ser compatível com a API do gov.br para autenticação de usuários e com a API do Waze para geração de rotas. (Interoperabilidade)
