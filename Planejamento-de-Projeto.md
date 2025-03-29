@@ -2,20 +2,22 @@
 
 ## 1. Backlog de Produto
 
-1. Histórias de usuário
+1. Histórias de usuário <br>
 
-* HU01 - Como governo, eu quero acessar o aplicativo com as credenciais governamentais para realizar coleta de lixo ou acompanhar um coleta.
-* HU02 - Como governo, eu quero iniciar o fluxo de coleta de lixo pelo aplicativo para cumprir a regulação do país.
-* HU03 - Como condutor da coleta de lixo, eu quero receber a rota de lixo mapeada em meu celular para se deslocar até a região e realizar a coleta de lixo.
-* HU04 -  Como coletor de lixo, eu quero realizar a coleta de lixo, para receber minha remuneração e sobreviver.
-* HU05 -  Como governo, eu quero acompanhar o status da coleta de lixo para assegurar que a coleta foi devidamente realizada.
-* HU06 -  Como usuário do aplicativo eu acessar o aplicativo para contribuir com feedbacks sobre a coleta em minha região.
-* HU07 - Como usuário do aplicativo, eu quero enviar um formulário preenchido para o aplicativo para que contribua na melhora continua da coleta em minha região.
+| **Id da história** | **Tipo da História** | Prioridade |
+| -- | -- | -- |
+| HU01 | Como governo, eu quero acessar o aplicativo com as credenciais governamentais para realizar coleta de lixo ou acompanhar um coleta. | Alta |
+| HU02 | Como governo, eu quero iniciar o fluxo de coleta de lixo pelo aplicativo para cumprir a regulação do país. | Alta |
+| HU03 | Como condutor da coleta de lixo, eu quero receber a rota de lixo mapeada em meu celular para se deslocar até a região e realizar a coleta de lixo. | Alta |
+| HU04 | Como coletor de lixo, eu quero realizar a coleta de lixo, para receber minha remuneração e sobreviver. | Alta |
+| HU05 | Como governo, eu quero acompanhar o status da coleta de lixo para assegurar que a coleta foi devidamente realizada. | Média |
+| HU06 | Como usuário do aplicativo eu acessar o aplicativo para contribuir com feedbacks sobre a coleta em minha região. | Baixa |
+| HU07 | Como usuário do aplicativo, eu quero enviar um formulário preenchido para o aplicativo para que contribua na melhora continua da coleta em minha região. | Baixa |
 
 2. Critérios de aceitação
 
 
-| **Criterios de Aceitação** | HU01 - Como governo, eu quero enviar requisições de coleta para o sistema com dados sobre a localização e quantidade de lixo para receber uma rota otimizada de coleta. |
+| **Criterios de Aceitação** | HU01 - Como governo, eu quero acessar o aplicativo com as credenciais governamentais para realizar coleta de lixo ou acompanhar um coleta. |
 | -- | -- |
 | **Critério 1** | O sistema deve permitir ao governo inserir dados como localização e quantidade de lixo para cada ponto de coleta. |
 | **Critério 2** | O sistema deve processar os dados e retornar uma rota otimizada, considerando tempo e recursos. |
@@ -44,15 +46,18 @@
 
 1. Calcular os Pontos não ajustados (PNA)
 
-| **Especificação** | **HU01 - Como governo, eu quero enviar requisições de coleta para o sistema com dados sobre a localização e quantidade de lixo para receber uma rota otimizada de coleta.** | **Valor**|
+| **Especificação** | **HU01 - Como governo, eu quero acessar o aplicativo com as credenciais governamentais para realizar coleta de lixo ou acompanhar um coleta..** | **Valor**|
 | -- | -- | -- |
-| **Tipos de interação** | O governo serializa o pacote com as requisições de para o prompt do sistema, não há interface gráfica  | 2 |
+| **Tipos de interação** | O governo através de uma interface gráfica pode realizar uma coleta ou acompanhar uma já existente  | 3 |
 | **Regras de negócio** |RN03 - Otimização de Rotas com Diretrizes Governamentais , | 1 |
 | **Número de entidades manipuladas** | Governo e Sistema  | 2 |
 | **Dados a serem lidos, criados, atualizados e excluídos (CRUD create, read, update e delete)** | Seriam apenas criadas rotas uma única vez | 2 |
 
 
 
+## 3. Estimativa de esforço, prazo e custo
+
+## 4. Riscos do Projeto
 
 ## 3. Estimativa de esforço, prazo e custo
 
