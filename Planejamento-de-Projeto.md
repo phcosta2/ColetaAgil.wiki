@@ -53,6 +53,12 @@
 | **Número de entidades manipuladas** | Governo e Aplicativo  | Média | 2 |
 | **Dados a serem lidos, criados, atualizados e excluídos (CRUD create, read, update e delete)** | leitura de dados passados pela API do gov.br | Média | 2 |
 
+| **Especificação** | **HU02 - Como governo, eu quero iniciar o fluxo de coleta de lixo pelo aplicativo para cumprir a regulação do país.** |**Tipo** | **Valor** |
+| -- | -- | -- | -- |
+| **Tipos de interação** | O governo através de uma interface gráfica inicia o fluxo de coleta | Complexa | 3 |
+| **Regras de negócio** |RN03 - o usuário tem acesso ao conteúdo personalizado de acordo com seu tipo de usuário.<br> | Simples | 1 |
+| **Número de entidades manipuladas** | Governo e Aplicativo  | Média | 2 |
+| **Dados a serem lidos, criados, atualizados e excluídos (CRUD create, read, update e delete)** | leitura de dados passados pela API do gov.br | Média | 2 |
 
 
 ## 3. Estimativa de esforço, prazo e custo
