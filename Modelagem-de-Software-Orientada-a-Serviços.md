@@ -171,9 +171,9 @@
 
 ### 6. Requisitos não funcionais
 
-* RNF01 - O sistema deve garantir a consistência e retomada de seu treinamento sem perder seu contexto ()
+* RNF01 - O sistema deve garantir a consistência e retomada de seu treinamento sem perder seu contexto (Recuperação)
 
-* RNF02 – O treinamento do modelo e o feedback do usuário funcionam de forma assíncrona ()
+* RNF02 – O treinamento do modelo e o feedback do usuário funcionam de forma assíncrona (Eficiência)
 
 * RNF03 - A validação prévia do formulário, será realizada automaticamente por um script em Python integrado no Backend do sistema (Restrição de linguagem)
 
