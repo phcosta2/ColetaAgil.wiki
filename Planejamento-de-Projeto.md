@@ -29,16 +29,12 @@
 | **Critério 1** | O coletor deve receber a rota de coleta via aplicativo ou sistema com informações detalhadas, como localização e horário. |
 | **Critério 2** |A rota de coleta deve ser atualizada em tempo real, caso haja alterações ou imprevistos. |
 | **Critério 3** | O coletor pode visualizar a rota em formato de mapa, com indicação clara dos pontos de coleta.  |
-| **Critério 4** | O coletor pode confirmar o recebimento da rota e iniciar a coleta. |
-| **Critério 5** | Caso a rota não seja recebida, o coletor deve ser notificado de erro e ter a opção de tentar novamente. |
 
-| **Criterios de Aceitação** | HU03 - Como governo, eu quero acompanhar o status da coleta de lixo para assegurar que a coleta foi devidamente realizada. |
-| -- | -- |
+| **Criterios de Aceitação**| **Identificação** | HU03 - Como governo, eu quero acompanhar o status da coleta de lixo para assegurar que a coleta foi devidamente realizada. |
+| -- | -- |  -- |
 | **Critério 1** | O coletor deve receber a rota de coleta via aplicativo ou sistema com informações detalhadas, como localização e horário. |
 | **Critério 2** |A rota de coleta deve ser atualizada em tempo real, caso haja alterações ou imprevistos. |
 | **Critério 3** | O coletor pode visualizar a rota em formato de mapa, com indicação clara dos pontos de coleta.  |
-| **Critério 4** | O coletor pode confirmar o recebimento da rota e iniciar a coleta. |
-| **Critério 5** | Caso a rota não seja recebida, o coletor deve ser notificado de erro e ter a opção de tentar novamente. |
 
 
 ## 2. Estimativa de Complexidade
