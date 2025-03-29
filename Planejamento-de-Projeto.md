@@ -4,12 +4,13 @@
 
 1. Histórias de usuário
 
-* HU01 - Como governo, eu quero enviar requisições de coleta para o sistema com dados sobre a localização e quantidade de lixo para receber uma rota otimizada de coleta.
-* HU02 - Como condutor da coleta de lixo, eu quero receber a rota de coleta via aplicativo Waze, para realizar o meu trabalho de forma eficiente.
-* HU03 - Como coletor de lixo, eu quero coletar o lixo nas áreas designadas para cumprir minhas tarefas e receber minha remuneração.
-* HU04 -  Como governo, eu quero acompanhar o progresso da coleta de lixo através do prompt, para me manter informado sobre o andamento da operação.
-* HU05 -  Como usuário do aplicativo, eu quero acessar o aplicativo para fornecer feedbacks da coleta de lixo na minha região.
-* HU06 -  Como usuário do aplicativo eu quero preencher o formulário do aplicativo para contribuir na melhora da coleta na minha região
+* HU01 - Como governo, eu quero acessar o aplicativo com as credenciais governamentais para realizar coleta de lixo ou acompanhar um coleta.
+* HU02 - Como governo, eu quero iniciar o fluxo de coleta de lixo pelo aplicativo para cumprir a regulação do país.
+* HU03 - Como condutor da coleta de lixo, eu quero receber a rota de lixo mapeada em meu celular para se deslocar até a região e realizar a coleta de lixo.
+* HU04 -  Como coletor de lixo, eu quero realizar a coleta de lixo, para receber minha remuneração e sobreviver.
+* HU05 -  Como governo, eu quero acompanhar o status da coleta de lixo para assegurar que a coleta foi devidamente realizada.
+* HU06 -  Como usuário do aplicativo eu acessar o aplicativo para contribuir com feedbacks sobre a coleta em minha região.
+* HU07 - Como usuário do aplicativo, eu quero enviar um formulário preenchido para o aplicativo para que contribua na melhora continua da coleta em minha região.
 
 2. Critérios de aceitação
 
