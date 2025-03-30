@@ -71,7 +71,7 @@
 
 ------------------------------------------------------------
 
-| Identificação | UC- 04 e TAREFA-06: Realizar coleta |
+| Identificação | TAREFA-06: Realizar coleta |
 | -- | -- |
 | **Função**| Executar a rota de coleta de lixo conforme indicado pelo modelo. |
 | **Atores** | Coletor,  Waze , Aplicativo. |
@@ -83,7 +83,7 @@
 
 ------------------------------------------------------------
 
-| Identificação | UC- 05 e TAREFA-07: Informar rota de coleta |
+| Identificação | UC- 04 e TAREFA-07: Informar rota de coleta |
 | -- | -- |
 | **Função**| Registrar automaticamente as áreas onde a coleta de lixo já foi realizada. |
 | **Atores** | Waze, Aplicativo. |
@@ -95,7 +95,7 @@
 
 ------------------------------------------------------------
 
-| Identificação | UC- 06 e TAREFA-08: Acessar o aplicativo (usuário comum) |
+| Identificação | UC- 05 e TAREFA-08: Acessar o aplicativo (usuário comum) |
 | -- | -- |
 | **Função**| Acessar o aplicativo |
 | **Atores** | Cidadão  (Aplicativo), Aplicativo |
@@ -107,7 +107,7 @@
 
 ------------------------------------------------------------
 
-| Identificação | UC- 07 e TAREFA-09: Enviar formulário |
+| Identificação | UC- 06 e TAREFA-09: Enviar formulário |
 | -- | -- |
 | **Função**| Enviar feedbacks da coleta na região |
 | **Atores** | Cidadão  (Aplicativo), Aplicativo |
