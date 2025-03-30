@@ -39,10 +39,10 @@
 | Identificação | UC - 03 e TAREFA-03: Compilar parâmetros |
 | -- | -- |
 | **Função**| Compilar e interpretar os parâmetros recebido do usuário governamental pelo aplicativo para o modelo |
-| **Atores** | Aplicativo , Modelo (Sistema) |
+| **Atores** | Aplicativo , Modelo (Sistema), Governo |
 | **Pré-condição** | Receber parâmetros de coleta do usuário governamental |
 | **Pós-condição** | Conversão dos parâmetros para uma linguagem que o modelo entende |
-| Fluxo Principal | 1- O aplicativo converte os parâmetros recebidos da interface gráfica do mesmo para linguagem python. <br> 2 - O aplicativo empacota a mensagem compilada. <br> 3 - O aplicativo envia o pacote pela rede para o modelo. |
+| Fluxo Principal | 1- O aplicativo converte os parâmetros recebidos da interface gráfica do governo do mesmo para linguagem python. <br> 2 - O aplicativo empacota a mensagem compilada. <br> 3 - O aplicativo envia o pacote pela rede para o modelo. |
 | Fluxo Alternativo | - |
 | Fluxo de Exceção | - |
 ------------------------------------------------------------
