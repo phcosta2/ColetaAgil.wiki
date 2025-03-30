@@ -50,7 +50,7 @@
 | Identificação | TAREFA-04: Gerar rota otimizada de coleta |
 | -- | -- |
 | **Função**| Gerar uma rota de coleta otimizada. |
-| **Atores** | Modelo, Waze, Aplicativo  |
+| **Atores** | Modelo, Aplicativo, API (Waze)  |
 | **Pré-condição** | Recebimento de parâmetros compilados pelo aplicativo |
 | **Pós-condição** | Geração de rota otimizada |
 | Fluxo Principal | 1 - O modelo recebe o pacote de dados do aplicativo com os parâmetros desejados. <br> 2 - O modelo interpreta os dados de coleta e aplica o algoritmo de colônia de formigas e busca tabo para esses filtros. <br> 3 - O modelo gera uma rota otimizada de coleta. <br> 4 - O modelo comunica a rota para a API do Waze e repassa o número de celular do condutor. |
@@ -62,10 +62,10 @@
 | Identificação | UC- 04 e TAREFA-05: Mapear rota |
 | -- | -- |
 | **Função**| Mapear a rota de coleta no waze |
-| **Atores** | Modelo, Waze, Condutor |
+| **Atores** | Modelo, Waze, Coletor, API (Waze) |
 | **Pré-condição** | Receber informações a API do waze |
 | **Pós-condição** | Geração de mapa no Waze |
-| Fluxo Principal | 1 - O Waze recebe requisição de mensagem pela sua API. <br> 2 - O Waze interpreta a mensagem recebida. <br> 3 - O Waze monta o mapa e envia para o celular do condutor e  uma _push notification_. |
+| Fluxo Principal | 1 - O Waze recebe requisição de mensagem pela sua API. <br> 2 - O Waze interpreta a mensagem recebida. <br> 3 - O Waze monta o mapa e envia para o celular do  coletor condutor uma _push notification_. |
 | Fluxo Alternativo | - |
 | Fluxo de Exceção | - |
 
@@ -86,10 +86,10 @@
 | Identificação | UC- 05 e TAREFA-07: Informar rota de coleta |
 | -- | -- |
 | **Função**| Registrar automaticamente as áreas onde a coleta de lixo já foi realizada. |
-| **Atores** | Waze, Aplicativo. |
+| **Atores** | Waze, Aplicativo, Governo |
 | **Pré-condição** | Estar em rota de coleta não finalizada |
 | **Pós-condição** | A área coletada é atualizada em tempo real no aplicativo, enviando relatório dos pontos recolhidos.  |
-| Fluxo Principal | 1- O Waze envia através de sua API quais pontos de coleta o caminhão já passou .<br> 2- O aplicativo recebe informação dos pontos e exibe um fluxo de quais caminhos já passou e quais faltam. |
+| Fluxo Principal | 1- O Waze envia através de sua API quais pontos de coleta o caminhão já passou .<br> 2- O aplicativo recebe informação dos pontos e exibe um fluxo de quais caminhos já passou e quais faltam. <br> 3 - O governo pode acompanhar o status de coleta |
 | Fluxo Alternativo | - |
 | Fluxo de Exceção | - |
 
