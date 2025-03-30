@@ -18,7 +18,7 @@
 | Identificação | UC-01 e TAREFA-01: Acessar o aplicativo (Governo) |
 | -- | -- |
 | **Função**| Acessar o aplicativo com as credenciais governamentais |
-| **Atores** | Governo , Aplicativo |
+| **Atores** | Governo , Aplicativo, API (gov.br) |
 | **Pré-condição** | Possuir uma conta gov.br com credenciais governamentais |
 | **Pós-condição** | Acesso ao aplicativo com a interface de coleta |
 | Fluxo Principal | 1- O usuário governamental instala e acessa o aplicativo. <br> 2 - O aplicativo solicitará o login através do gov.br. <br> 3 - O usuário governamental clica no botão gov.br e acessara a API do gov.br <br> 4 - O usuário governamental será redirecionado para uma janela da API gov.br e inserirá suas credenciais. <br> 5 - Após inserir login e senha a API validará com o servidor gov.br <br> 6 - Assim que validado a API gov.br fornecerá informações ao aplicativo (nome, sobrenome , CPF). <br> 7- O sistema providenciará acesso ao usuário governamental apenas para a interface de realizar coleta.  <br> |
@@ -110,7 +110,7 @@
 | Identificação | UC- 07 e TAREFA-09: Enviar formulário |
 | -- | -- |
 | **Função**| Enviar feedbacks da coleta na região |
-| **Atores** | Cidadão  (Aplicativo), Aplicativo |
+| **Atores** | Cidadão  (Aplicativo), Aplicativo, API (gov.br) |
 | **Pré-condição** | Acesso ao aplicativo |
 | **Pós-condição** | Enviar feedbacks para o aplicativo |
 | Fluxo Principal | 1- O usuário acessa a opção "enviar feedback". <br> 2 - O aplicativo mostrará um formulário para o usuário preencher. <br> 3 - O usuário preenche o formulário e envia. <br> |
