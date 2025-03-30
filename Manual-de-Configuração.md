@@ -41,7 +41,7 @@ No próprio repositório do projeto, na aba Wiki, cada página corresponderá a 
 Na página inicial, cada alteração relacionada a imagens e fluxos será organizada em pastas por entrega. Cada pasta conterá os artefatos nomeados conforme sua versão.
 
 - `Entrega 1 (GP)/` - Contém os artefatos de cada versão do canva alterada até o presente momento.
-- `Entrega 3 (GP)/` - Contém os artefatos de cada versão do planejamento de projeto alterada até o presente momento.
+- `Entrega 3 (GP)/` - Contém os últimos artefatos de cada versão do projeto inteiro ().
 - `Entrega 4 (SW)/` - Contém os artefatos de cada versão de engenharia de software orientada a serviços alterada até o presente momento.
 - `README.md:` Contém uma breve descrição da finalidade deste repositório.
 
