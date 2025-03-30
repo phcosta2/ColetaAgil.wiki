@@ -86,7 +86,7 @@
 | Identificação | UC- 05 e TAREFA-07: Informar rota de coleta |
 | -- | -- |
 | **Função**| Registrar automaticamente as áreas onde a coleta de lixo já foi realizada. |
-| **Atores** | Waze, Aplicativo, Governo |
+| **Atores** | Waze, API (Waze), Aplicativo, Governo |
 | **Pré-condição** | Estar em rota de coleta não finalizada |
 | **Pós-condição** | A área coletada é atualizada em tempo real no aplicativo, enviando relatório dos pontos recolhidos.  |
 | Fluxo Principal | 1- O Waze envia através de sua API quais pontos de coleta o caminhão já passou .<br> 2- O aplicativo recebe informação dos pontos e exibe um fluxo de quais caminhos já passou e quais faltam. <br> 3 - O governo pode acompanhar o status de coleta |
