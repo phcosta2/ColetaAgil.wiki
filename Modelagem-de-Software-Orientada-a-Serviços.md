@@ -36,7 +36,7 @@
 | Fluxo Alternativo | 4.1 - O aplicativo verifica que há campos faltando no formulário e não permite o envio o formulário até que o usuário governamental preencha todos os campos |
 | Fluxo de Exceção | - |
 ------------------------------------------------------------
-| Identificação | TAREFA-03: Compilar parâmetros |
+| Identificação | UC - 03 e TAREFA-03: Compilar parâmetros |
 | -- | -- |
 | **Função**| Compilar e interpretar os parâmetros recebido do usuário governamental pelo aplicativo para o modelo |
 | **Atores** | Aplicativo , Modelo (Sistema) |
@@ -59,7 +59,7 @@
 
 ------------------------------------------------------------
 
-| Identificação | UC- 03 e TAREFA-05: Mapear rota |
+| Identificação | UC- 04 e TAREFA-05: Mapear rota |
 | -- | -- |
 | **Função**| Mapear a rota de coleta no waze |
 | **Atores** | Modelo, Waze, Condutor |
@@ -83,7 +83,7 @@
 
 ------------------------------------------------------------
 
-| Identificação | UC- 04 e TAREFA-07: Informar rota de coleta |
+| Identificação | UC- 05 e TAREFA-07: Informar rota de coleta |
 | -- | -- |
 | **Função**| Registrar automaticamente as áreas onde a coleta de lixo já foi realizada. |
 | **Atores** | Waze, Aplicativo. |
@@ -95,7 +95,7 @@
 
 ------------------------------------------------------------
 
-| Identificação | UC- 05 e TAREFA-08: Acessar o aplicativo (usuário comum) |
+| Identificação | UC- 06 e TAREFA-08: Acessar o aplicativo (usuário comum) |
 | -- | -- |
 | **Função**| Acessar o aplicativo |
 | **Atores** | Cidadão  (Aplicativo), Aplicativo |
@@ -107,7 +107,7 @@
 
 ------------------------------------------------------------
 
-| Identificação | UC- 06 e TAREFA-09: Enviar formulário |
+| Identificação | UC- 07 e TAREFA-09: Enviar formulário |
 | -- | -- |
 | **Função**| Enviar feedbacks da coleta na região |
 | **Atores** | Cidadão  (Aplicativo), Aplicativo |
