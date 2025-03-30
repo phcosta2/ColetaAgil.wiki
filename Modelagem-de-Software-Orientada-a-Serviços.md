@@ -2,15 +2,15 @@
 
 ### 1. Modelo ASIS
 
-![ASIS](https://github.com/phcosta2/ColetaAgil/blob/main/ASIS(2.0.0).png)
+![ASIS](https://github.com/phcosta2/ColetaAgil/blob/main/Entrega%204%20(SW)/ASIS(2.0.0).png)
 
 ### 2. Modelo TOBE
 
-![TOBE](https://github.com/phcosta2/ColetaAgil/blob/main/TOBE(3.0.0).png)
+![TOBE](https://github.com/phcosta2/ColetaAgil/blob/main/Entrega%204%20(SW)/TOBE(3.0.0).png)
 
 ### 3. Diagrama de Casos de Uso
 
-![CASOS DE USO](https://github.com/phcosta2/ColetaAgil/blob/main/CASOSDEUSO(2.0.0).png)
+![CASOS DE USO](https://github.com/phcosta2/ColetaAgil/blob/main/Entrega%204%20(SW)/CASOSDEUSO(3.0.0).png)
 
 
 ### 4. Tarefas
