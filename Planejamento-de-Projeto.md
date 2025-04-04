@@ -45,6 +45,7 @@
 | **Regras de negócio** |RN03 - o usuário tem acesso ao conteúdo personalizado de acordo com seu tipo de usuário.<br> | Simples | 1 |
 | **Número de entidades manipuladas** | Governo e Aplicativo  | Média | 2 |
 | **Dados a serem lidos, criados, atualizados e excluídos (CRUD create, read, update e delete)** | leitura de dados passados pela API do gov.br | Média | 1 |
+| **Pontos Totais** |  |  | 10 |
 
 | **Especificação** | **HU02 - Como governo, eu quero iniciar o fluxo de coleta de lixo pelo aplicativo para cumprir a regulação do país.** |**Tipo** | **Valor** |
 | -- | -- | -- | -- |
@@ -52,6 +53,7 @@
 | **Regras de negócio** |RN03 - o usuário tem acesso ao conteúdo personalizado de acordo com seu tipo de usuário.<br> RN07 – Mediante a realização de coleta deve ser preenchido um formulário <br> O treinamento do modelo será interrompido imediatamente sempre que houver uma requisição de coleta do governo, priorizando a execução do fluxo de coleta antes de retomar o treinamento. | Complexa | 3 |
 | **Número de entidades manipuladas** | Governo e Aplicativo  | Média | 2 |
 | **Dados a serem lidos, criados, atualizados e excluídos (CRUD create, read, update e delete)** | Escolher parêmtros de coletas suportados pelo aplicativo (Criar) | Média | 2 |
+| **Pontos Totais** |  |  | 7 |
 
 | **Especificação** | **HU03 - Como governo, eu quero acompanhar o status da coleta de lixo para assegurar que a coleta foi devidamente realizada.** |**Tipo** | **Valor** |
 | -- | -- | -- | -- |
@@ -59,7 +61,22 @@
 | **Regras de negócio** |RN03 - o usuário tem acesso ao conteúdo personalizado de acordo com seu tipo de usuário.<br> RN07 – Mediante a realização de coleta deve ser preenchido um formulário <br> O treinamento do modelo será interrompido imediatamente sempre que houver uma requisição de coleta do governo, priorizando a execução do fluxo de coleta antes de retomar o treinamento. | Complexa | 3 |
 | **Número de entidades manipuladas** | Governo e Aplicativo  | Média | 2 |
 | **Dados a serem lidos, criados, atualizados e excluídos (CRUD create, read, update e delete)** | Escolher parêmtros de coletas suportados pelo aplicativo (Criar) | Média | 2 |
+| **Pontos Totais** |  |  | 10 |
 
+
+2. Calcular o fator de ajuste levando em consideração as dimensões ambientais.
+
+| **Especificação** | **Valor** |
+| -- | -- |
+|**Dimensão Organizacional (0-6)**| 3 |
+|**Dimensão de infraestrutura de desenvolvimento (0-6)** | 3 |
+|**Dimensão da equipe (0-6)**| 3 |
+|**Dimensão da tecnologia (0-6)**| 3 |
+|**Dimensão de processo (0-6)**| 3 |
+|**Dimensão de negócio (0-6)**| 3 |
+|**Total**| 18 |
+
+**Nota**: O seguinte diagrama foi feito com base no diagrama fornecida pela professora em sala de aula, no qual todos o grupos devem ultilizar em seu trabalho, a soma da pontuação resultante é 18, revelando o coeficiente de complexidade 1 e que o ambiente não dificulta o trabalho da equipe
 
 
 ## 3. Estimativa de esforço, prazo e custo
