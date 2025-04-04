@@ -17,22 +17,22 @@
 
 | **Criterios de Aceitação** | HU01 - Como governo, eu quero acessar o aplicativo com as credenciais governamentais para realizar coleta de lixo ou acompanhar um coleta. |
 | -- | -- |
-| **Critério 1** | **Dado** que sou um usuário do governo com credenciais válidas e estou na página de login do aplicativo. |
-| **Critério 2** | **Quando** eu inserir minhas credenciais governamentais corretamente e clicar em "Entrar". |
+| **Critério 1** | **Dado** que sou um usuário do governo com credenciais governamentais acabei de abrir o aplicativo. |
+| **Critério 2** | **Quando** eu inserir minhas credenciais governamentais e acessar o aplicativo. |
 | **Critério 3** | **Então** eu devo ser redirecionado para a tela principal do aplicativo e devo ter a opção de realizar uma coleta de lixo ou acompanhar uma coleta.  |
 
 
 | **Criterios de Aceitação** | HU02 - Como governo, eu quero iniciar o fluxo de coleta de lixo pelo aplicativo para cumprir a regulação do país. |
 | -- | -- |
-| **Critério 1** | **Dado** que sou um usuário do governo com credenciais válidas e estou na tela principal do aplicativo |
+| **Critério 1** | **Dado** que sou um usuário com credenciais governamentais e realizei o login no aplicativo |
 | **Critério 2**  | **Quando** eu selecionar a opção "Iniciar coleta de lixo". |
-| **Critério 3** |  **Então** o fluxo de coleta de lixo deve ser iniciado e eu devo receber uma confirmação de que o processo está em conformidade com a regulação do país  |
+| **Critério 3** |  **Então** o fluxo de coleta de lixo deve ser iniciado e eu devo receber atualizações na opção de "Acompanhar Coleta"  |
 
 | **Criterios de Aceitação**| HU03 -  Como condutor da coleta de lixo, eu quero receber a rota de lixo mapeada em meu celular para se deslocar até a região e realizar a coleta de lixo. |
 | -- | -- | 
-| **Critério 1** | (Dado) O coletor deve receber a rota de coleta via aplicativo ou sistema com informações detalhadas, como localização e horário. |
-| **Critério 2** | (Quando) A rota de coleta deve ser atualizada em tempo real, caso haja alterações ou imprevistos. |
-| **Critério 3** | (Então) O coletor pode visualizar a rota em formato de mapa, com indicação clara dos pontos de coleta.  |
+| **Critério 1** | **Dado** que o condutor coletor está em seu turno de expediente e tem acesso ao seu celular |
+| **Critério 2** | **Quando** ele receber uma notificação de coleta de lixo em seu dispositivo |
+| **Critério 3** | **Então** o coletor condutor se deslocará na área tracejada e os demais coletores coletarão o lixo  |
 
 
 ## 2. Estimativa de Complexidade
