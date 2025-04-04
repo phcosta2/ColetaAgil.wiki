@@ -78,6 +78,11 @@
 
 **Nota**: O seguinte diagrama foi feito com base no diagrama fornecida pela professora em sala de aula, no qual todos o grupos devem ultilizar em seu trabalho, a soma da pontuação resultante é 18, revelando o coeficiente de complexidade 1 e que o ambiente não dificulta o trabalho da equipe
 
+3. Estimar os Pontos Ajustados (PA)
+
+4. Calcular os Pontos por casos de uso (PUC)
+
+
 
 ## 3. Estimativa de esforço, prazo e custo
 
