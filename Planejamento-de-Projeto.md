@@ -163,7 +163,7 @@ PUC = (PA x DA )/36
 | UC06 | Acessar o aplicativo (usuário comum) | 7 | 18 | 3,5 |
 | UC07 | Enviar Formulário | 9 | 18 | 4,5 |
 | Total |  |  |  | 26,5 
-
+<!--
 > Consideração de Casos de Uso x Histórias de usuário para PUC:<br>
 > Para a HU01 foi utilizado os PUCS de UC01 e uma parte de UC02<br>
 > Para a HU02 foi utilizado os PUCS referentes a UC03 e uma parte de UC02<br>
@@ -171,7 +171,7 @@ PUC = (PA x DA )/36
 > Para a HU04 foi utilizado os PUCS referentes a UC05<br>
 > Para a HU05 foi utilizado os PUCS referentes a UC06<br>
 > Para a HU06 foi utilizado os PUCS referentes a UC07<br>
-
+-->
 
 
 ## 3. Estimativa de esforço, prazo e custo
