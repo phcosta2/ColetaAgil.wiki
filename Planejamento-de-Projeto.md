@@ -177,7 +177,7 @@ TOTAL DE HORAS = R$ 44100,00
 
 ## 4. Riscos do Projeto
 
-
+1. Especificação dos Riscos
 |ID | Descrição | Fonte |
 |-- | -- | -- |
 |Risco01 | Indisponibilidade do modelo | Tecnologia - hardware |
@@ -186,4 +186,14 @@ TOTAL DE HORAS = R$ 44100,00
 |Risco04 | Reestruturação de requisitos para aperfeiçoamento do projeto | Projeto - requisitos |
 |Risco05 | Falta de adesão ao aplicativo para enviar feedbacks | Pessoa - cliente |
 |Risco06 | Indisponibilidade de um membro do grupo | Pessoa - equipe |
+2. Impactos dos Riscos
 
+
+|ID | Descrição | Probabilidade | Impacto | Importância |
+|-- | -- | -- |  -- |  -- |
+|Risco01 | Indisponibilidade do modelo | Baixa | Alta | Alta |
+|Risco02 | API estar em manutenção/indisponível | Baixa | Alta | Alta |
+|Risco03 | Não terminar o projeto a tempo por falta de mão de obra  | Média | Alta | Alta |
+|Risco04 | Reestruturação de requisitos para aperfeiçoamento do projeto | Média | Média | Alta |
+|Risco05 | Falta de adesão ao aplicativo para enviar feedbacks | Baixa | Média | Média |
+|Risco06 | Indisponibilidade de um membro do grupo | Baixa | Alta | Alta |
