@@ -183,10 +183,13 @@ TOTAL DE HORAS = R$ 44100,00
 |-- | -- | -- |
 |Risco01 | Indisponibilidade do modelo | Tecnologia - hardware |
 |Risco02 | API estar em manutenção/indisponível | Tecnologia - software |
-|Risco03 | Não terminar o projeto a tempo por falta de mão de obra | Projeto - cronograma |
-|Risco04 | Reestruturação de requisitos para aperfeiçoamento do projeto | Projeto - requisitos |
-|Risco05 | Falta de adesão ao aplicativo para enviar feedbacks | Pessoa - cliente |
-|Risco06 | Indisponibilidade de um membro do grupo | Pessoa - equipe |
+|Risco03 | Indisponibilidade do aplicativo | Tecnologia - software |
+|Risco04 | Não terminar o projeto a tempo por falta de mão de obra | Projeto - cronograma |
+|Risco05 | Reestruturação de requisitos para aperfeiçoamento do projeto | Projeto - requisitos |
+|Risco06 | Necessidade de pesquisa para elaboração das entregas | Projeto - entregas |
+|Risco07 | Falta de adesão ao aplicativo para enviar feedbacks | Pessoa - colaborador |
+|Risco08 | Indisponibilidade de um membro do grupo | Pessoa - equipe |
+|Risco09 | Não adesão do governo | Pessoa - cliente |
 
 
 2. Impactos dos Riscos
@@ -196,19 +199,25 @@ TOTAL DE HORAS = R$ 44100,00
 |-- | -- | -- |  -- |  -- |
 |Risco01 | Indisponibilidade do modelo | Baixa | Alta | Alta |
 |Risco02 | API estar em manutenção/indisponível | Baixa | Alta | Alta |
-|Risco03 | Não terminar o projeto a tempo por falta de mão de obra  | Média | Alta | Alta |
-|Risco04 | Reestruturação de requisitos para aperfeiçoamento do projeto | Média | Média | Alta |
-|Risco05 | Falta de adesão ao aplicativo para enviar feedbacks | Baixa | Média | Média |
-|Risco06 | Indisponibilidade de um membro do grupo | Baixa | Alta | Alta |
+|Risco03 | Indisponibilidade do aplicativo | Baixa | Alta | Alta |
+|Risco04 | Não terminar o projeto a tempo por falta de mão de obra  | Média | Alta | Alta |
+|Risco05 | Reestruturação de requisitos para aperfeiçoamento do projeto | Média | Média | Alta |
+|Risco06 | Necessidade de pesquisa para elaboração das entregas | Média | Média | Alta |
+|Risco07 | Falta de adesão ao aplicativo para enviar feedbacks | Baixa | Média | Média |
+|Risco08 | Indisponibilidade de um membro do grupo | Baixa | Alta | Alta |
+|Risco09 | Não adesão do governo | Baixa | Alta | Alta |
 
 3. Planos de Mitigação e Contingência de Riscos
 
 |ID | Descrição | Ação de Mitigação (redução de probabilidade) | Ação de Mitigação (redução de impacto) | Ação de Contingência |
 |-- | -- | -- |  -- |   -- | 
-|Risco01 | Indisponibilidade do modelo | Baixa | Alta | -- | 
-|Risco02 | API estar em manutenção/indisponível | Baixa | Alta | -- | 
-|Risco03 | Não terminar o projeto a tempo por falta de mão de obra  | Média | Alta | -- | 
-|Risco04 | Reestruturação de requisitos para aperfeiçoamento do projeto | Média | Média |  -- | 
-|Risco05 | Falta de adesão ao aplicativo para enviar feedbacks | Baixa | Média |  -- | 
-|Risco06 | Indisponibilidade de um membro do grupo | Baixa | Alta | -- | 
+|Risco01 | Indisponibilidade do modelo | Verificação constante do estado do servidor | Realização de backups regularmente | - |
+|Risco02 | API estar em manutenção/indisponível | Verificação constante do estado de funcionamento da API | Não há (elaborar um novo programa) | Buscar a migração de API |
+|Risco03 | Indisponibilidade do aplicativo | Verificação constante do estado do aplicativo | Salvar um backup do código do aplicativo | Subir o aplicativo em outro sevidor |
+|Risco04 | Não terminar o projeto a tempo por falta de mão de obra  | Contratar funcionários para elaboração do projeto | Renegociar/ aumentar o prazo | - |
+|Risco05 | Reestruturação de requisitos para aperfeiçoamento do projeto | Solicitar feedbacks regularmente a  um especialista (professora) e informar o cliente | Utilizar técnicas de mapeamento de projeto para não haver a necessidade de alteração  | Reestruturar o projeto |
+|Risco06 | Necessidade de pesquisa para elaboração das entregas | prestar a atenção na matéria e perguntar caso haja dúvidas | Realizar pesquisas rapidas e objetivas na internet | aumentar o prazo |
+|Risco07 | Falta de adesão ao aplicativo para enviar feedbacks | Fazer uma propaganda do aplicativo | Proporcionar melhoria de coleta de lixo | - |
+|Risco08 | Indisponibilidade de um membro do grupo | Baixa | Alta | - |
+|Risco09 | Não adesão do governo | Realizar entrevista regulares com os Stakeholders | Fazer um projeto que o governo consigo reutilizar para outra finalidade | - |
 
