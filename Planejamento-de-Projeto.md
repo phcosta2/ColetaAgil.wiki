@@ -183,7 +183,7 @@ TOTAL DE HORAS = R$ 44100,00
 |-- | -- | -- |
 |Risco01 | Indisponibilidade do modelo | Tecnologia - hardware |
 |Risco02 | API estar em manutenção/indisponível | Tecnologia - software |
-|Risco03 | Indisponibilidade do aplicativo | Tecnologia - software |
+|Risco03 | Indisponibilidade do aplicativo | Tecnologia - hardware |
 |Risco04 | Não terminar o projeto a tempo por falta de mão de obra | Projeto - cronograma |
 |Risco05 | Reestruturação de requisitos para aperfeiçoamento do projeto | Projeto - requisitos |
 |Risco06 | Necessidade de pesquisa para elaboração das entregas | Projeto - entregas |
@@ -211,13 +211,13 @@ TOTAL DE HORAS = R$ 44100,00
 
 |ID | Descrição | Ação de Mitigação (redução de probabilidade) | Ação de Mitigação (redução de impacto) | Ação de Contingência |
 |-- | -- | -- |  -- |   -- | 
-|Risco01 | Indisponibilidade do modelo | Verificação constante do estado do servidor | Realização de backups regularmente | - |
-|Risco02 | API estar em manutenção/indisponível | Verificação constante do estado de funcionamento da API | Não há (elaborar um novo programa) | Buscar a migração de API |
-|Risco03 | Indisponibilidade do aplicativo | Verificação constante do estado do aplicativo | Salvar um backup do código do aplicativo | Subir o aplicativo em outro sevidor |
-|Risco04 | Não terminar o projeto a tempo por falta de mão de obra  | Contratar funcionários para elaboração do projeto | Renegociar/ aumentar o prazo | - |
-|Risco05 | Reestruturação de requisitos para aperfeiçoamento do projeto | Solicitar feedbacks regularmente a  um especialista (professora) e informar o cliente | Utilizar técnicas de mapeamento de projeto para não haver a necessidade de alteração  | Reestruturar o projeto |
-|Risco06 | Necessidade de pesquisa para elaboração das entregas | prestar a atenção na matéria e perguntar caso haja dúvidas | Realizar pesquisas rapidas e objetivas na internet | aumentar o prazo |
-|Risco07 | Falta de adesão ao aplicativo para enviar feedbacks | Fazer uma propaganda do aplicativo | Proporcionar melhoria de coleta de lixo | - |
-|Risco08 | Indisponibilidade de um membro do grupo | Baixa | Alta | - |
+| Risco01 | Indisponibilidade do modelo | Verificação constante do estado do servidor | Realização de backups regularmente | - |
+| Risco02 | API estar em manutenção/indisponível | Verificação constante do estado de funcionamento da API | - | - |
+| Risco03 | Indisponibilidade do aplicativo | Verificação constante do estado do aplicativo | Manter pelo menos 2 servidores com o código do aplicativo | Trocar o servidor sendo utilizado |
+| Risco04 | Não terminar o projeto a tempo por falta de mão de obra  | Contratar funcionários para elaboração do projeto | Usar métodos ágeis para fechamento das sprint em um determinado prazo | Renegociar o prazo de entrega |
+| Risco05 | Reestruturação de requisitos para aperfeiçoamento do projeto | Contratar uma Mentoria para revisões periódicas |  | Renegociar o prazo de entrega |
+| Risco06 | Necessidade de pesquisa para elaboração das entregas | Revisão dos conteúdos das entregas | Realizar pesquisas rápidas e objetivas na internet | - |
+|Risco07 | Falta de adesão ao aplicativo para enviar feedbacks | Fazer uma propaganda do aplicativo | - | - |
+|Risco08 | Indisponibilidade de um membro do grupo por acidentes | Proporcionar uma infraestrutura adequada de trabalho | Contratar mais funcionários qualificados | - |
 |Risco09 | Não adesão do governo | Realizar entrevista regulares com os Stakeholders | Fazer um projeto que o governo consigo reutilizar para outra finalidade | - |
 
