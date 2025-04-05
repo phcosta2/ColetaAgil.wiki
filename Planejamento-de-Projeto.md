@@ -176,3 +176,14 @@ Valor hora = R$ 70,00
 TOTAL DE HORAS = R$ 44100,00
 
 ## 4. Riscos do Projeto
+
+
+|ID | Descrição | Fonte |
+|-- | -- | -- |
+|Risco01 | Indisponibilidade do modelo | Tecnologia - hardware |
+|Risco02 | API estar em manutenção/indisponível | Tecnologia - software |
+|Risco03 | Não terminar o projeto a tempo por falta de mão de obra | Projeto - cronograma |
+|Risco04 | Reestruturação de requisitos para aperfeiçoamento do projeto | Projeto - requisitos |
+|Risco05 | Falta de adesão ao aplicativo para enviar feedbacks | Pessoa - cliente |
+|Risco06 | Indisponibilidade de um membro do grupo | Pessoa - equipe |
+
