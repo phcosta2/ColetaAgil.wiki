@@ -140,13 +140,13 @@ Seguindo a formula mostrada em sala de aula Pontos Ajustados (PA) = PNA x C temo
 
 | **Casos de Uso** | **Especificação** |**PNAs Totais** | **Multiplicador C** | **PA** |
 | -- | -- | -- | -- | -- |
-| UC01 | Acessar o aplicativo (Governo) | 8 | 1 | 8 |
-| UC02 | Solicitar Coleta | 10 | 1 | 10 |
-| UC03 | Compilar Parâmetros | 8 | 1 | 8 |
-| UC04 | Mapear Rota | 9 | 1 | 9 |
-| UC05 | Informar rota de coleta | 10 | 1 | 10 |
-| UC06 | Acessar o aplicativo (usuário comum) | 8 | 1 | 8 |
-| UC07 | Enviar Formulário | 10 | 1 | 10 |
+| UC01 | Acessar o aplicativo (Governo) | 7 | 1 | 7 |
+| UC02 | Solicitar Coleta | 9 | 1 | 9 |
+| UC03 | Compilar Parâmetros | 6 | 1 | 6 |
+| UC04 | Mapear Rota | 7 | 1 | 7 |
+| UC05 | Informar rota de coleta | 8 | 1 | 8 |
+| UC06 | Acessar o aplicativo (usuário comum) | 7 | 1 | 7 |
+| UC07 | Enviar Formulário | 9 | 1 | 9 |
 
 
 4. Calcular os Pontos por casos de uso (PUC)
@@ -155,22 +155,22 @@ PUC = (PA x DA )/36
 
 | **Casos de Uso** | **Especificação** | **PA** | **DA** | **PUC** |
 | -- | -- | -- | -- | -- |
-| UC01 | Acessar o aplicativo (Governo) | 8 | 18 | 4 |
-| UC02 | Solicitar Coleta | 10 | 18 | 5 |
-| UC03 | Compilar Parâmetros | 8 | 18 | 4 |
-| UC04 | Mapear Rota | 9 | 18 | 4,5 |
-| UC05 | Informar rota de coleta | 10 | 18 | 5 |
-| UC06 | Acessar o aplicativo (usuário comum) | 8 | 18 | 4 |
-| UC07 | Enviar Formulário | 10 | 18 | 5 |
-| Total |  |  |  | 31,5 |
+| UC01 | Acessar o aplicativo (Governo) | 7 | 18 | 3,5 |
+| UC02 | Solicitar Coleta | 9 | 18 | 4,5 |
+| UC03 | Compilar Parâmetros | 6 | 18 | 3 |
+| UC04 | Mapear Rota | 7 | 18 | 3,5 |
+| UC05 | Informar rota de coleta | 8 | 18 | 4 |
+| UC06 | Acessar o aplicativo (usuário comum) | 7 | 18 | 3,5 |
+| UC07 | Enviar Formulário | 9 | 18 | 4,5 |
+| Total |  |  |  | 26,5 |
 
 ## 3. Estimativa de esforço, prazo e custo
 
 PUC = 20h/puc
-TOTAL DE HORAS = 630 HORAS
+TOTAL DE HORAS = 530 HORAS
 
 Jornada = 8 horas\dia
-TOTAL DE DIAS =  79 (78,75) DIAS + 20% de riscos (15,8) = 95 (94,8)dias
+TOTAL DE DIAS =  67 (66.25) DIAS + 20% de riscos (13,25) = 80 (79,5)dias
 
 Valor hora = R$ 70,00
 TOTAL DE HORAS = R$ 44100,00
