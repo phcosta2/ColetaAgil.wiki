@@ -241,3 +241,4 @@ TOTAL DE HORAS = R$ 37100,00
 
 ![](https://github.com/phcosta2/ColetaAgil/blob/main/ganttgrafico(1.0.0).png)
 
+> Quadro kanban sendo feito nesse exato momento, favor aguardar até as 18h
