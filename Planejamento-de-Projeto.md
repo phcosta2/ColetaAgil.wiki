@@ -151,7 +151,18 @@ Seguindo a formula mostrada em sala de aula Pontos Ajustados (PA) = PNA x C temo
 
 4. Calcular os Pontos por casos de uso (PUC)
 
+PUC = (PA x DA )/36
 
+| **Casos de Uso** | **Especificação** | **PA** | **DA** | **PUC** |
+| -- | -- | -- | -- | -- |
+| UC01 | Acessar o aplicativo (Governo) | 8 | 18 | 4 |
+| UC02 | Solicitar Coleta | 10 | 18 | 5 |
+| UC03 | Compilar Parâmetros | 8 | 18 | 4 |
+| UC04 | Mapear Rota | 9 | 18 | 4,5 |
+| UC05 | Informar rota de coleta | 10 | 18 | 5 |
+| UC06 | Acessar o aplicativo (usuário comum) | 8 | 18 | 4 |
+| UC07 | Enviar Formulário | 10 | 18 | 5 |
+| Total |  |  |  | 31,5 |
 
 ## 3. Estimativa de esforço, prazo e custo
 
