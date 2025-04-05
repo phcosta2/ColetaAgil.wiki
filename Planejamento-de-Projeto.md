@@ -9,9 +9,9 @@
 | HU01 | Como governo, eu quero acessar o aplicativo com as credenciais governamentais para realizar coleta de lixo ou acompanhar um coleta. | Alta |
 | HU02 | Como governo, eu quero iniciar o fluxo de coleta de lixo pelo aplicativo para cumprir a regulação do país. | Alta |
 | HU03 | Como condutor da coleta de lixo, eu quero receber a rota de lixo mapeada em meu celular para se deslocar até a região e realizar a coleta de lixo. | Alta |
-| HU05 | Como governo, eu quero acompanhar o status da coleta de lixo para assegurar que a coleta foi devidamente realizada. | Média |
-| HU06 | Como usuário do aplicativo eu acessar o aplicativo para contribuir com feedbacks sobre a coleta em minha região. | Baixa |
-| HU07 | Como usuário do aplicativo, eu quero enviar um formulário preenchido para o aplicativo para que contribua na melhora continua da coleta em minha região. | Baixa |
+| HU04 | Como governo, eu quero acompanhar o status da coleta de lixo para assegurar que a coleta foi devidamente realizada. | Média |
+| HU05 | Como usuário do aplicativo eu acessar o aplicativo para contribuir com feedbacks sobre a coleta em minha região. | Baixa |
+| HU06 | Como usuário do aplicativo, eu quero enviar um formulário preenchido para o aplicativo para que contribua na melhora continua da coleta em minha região. | Baixa |
 
 2. Critérios de aceitação
 
