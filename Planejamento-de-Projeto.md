@@ -170,7 +170,7 @@ PUC = 20h/puc
 TOTAL DE HORAS = 630 HORAS
 
 Jornada = 8 horas\dia
-TOTAL DE DIAS =  79 (78,75) DIAS
+TOTAL DE DIAS =  79 (78,75) DIAS + 20% de riscos (15,8) = 95 (94,8)dias
 
 Valor hora = R$ 70,00
 TOTAL DE HORAS = R$ 44100,00
