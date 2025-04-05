@@ -166,8 +166,13 @@ PUC = (PA x DA )/36
 
 ## 3. Estimativa de esforço, prazo e custo
 
-## 4. Riscos do Projeto
+PUC = 20h/puc
+TOTAL DE HORAS = 630 HORAS
 
-## 3. Estimativa de esforço, prazo e custo
+Jornada = 8 horas\dia
+TOTAL DE DIAS =  79 (78,75) DIAS
+
+Valor hora = R$ 70,00
+TOTAL DE HORAS = R$ 44100,00
 
 ## 4. Riscos do Projeto
