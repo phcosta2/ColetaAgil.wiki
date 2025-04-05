@@ -182,9 +182,12 @@ TOTAL DE HORAS = 530 HORAS
 Jornada = 8 horas\dia
 TOTAL DE DIAS =  67 (66.25) DIAS + 20% de riscos (13,25) = 80 (79,5)dias
 
+> Há também mais 1 dia para reunião de kickoff e 2 para a a reunião de planejamento, considerando eles temos 83 dias.
+
 Valor hora = R$ 70,00
 TOTAL DE HORAS = R$ 37100,00
 
+> levando em consideração o cisto da reunião de kickoff e planejamento temos 38780,00.
 
 ## 4. Riscos do Projeto
 
