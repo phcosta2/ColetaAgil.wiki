@@ -235,3 +235,6 @@ TOTAL DE HORAS = R$ 37100,00
 |Risco08 | Indisponibilidade de um membro do grupo por acidentes | Proporcionar uma infraestrutura adequada de trabalho | Contratar mais funcionários qualificados | - |
 |Risco09 | Não adesão do governo | Realizar entrevista regulares com os Stakeholders | Fazer um projeto que o governo consigo reutilizar para outra finalidade | - |
 
+## cronograma e o quadro kanban
+
+
