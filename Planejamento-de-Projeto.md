@@ -183,7 +183,7 @@ Jornada = 8 horas\dia
 TOTAL DE DIAS =  67 (66.25) DIAS + 20% de riscos (13,25) = 80 (79,5)dias
 
 Valor hora = R$ 70,00
-TOTAL DE HORAS = R$ 44100,00
+TOTAL DE HORAS = R$ 37100,00
 
 
 ## 4. Riscos do Projeto
