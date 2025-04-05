@@ -159,7 +159,7 @@
 
 * 	RN01: O treinamento do modelo será interrompido imediatamente sempre que houver uma requisição de coleta do governo, priorizando a execução do fluxo de coleta antes de retomar o treinamento.
 * 	RN02 – O sistema possui dois estados iniciais: Treinar modelo e acessar o aplicativo.
-* 	RN03 - o usuário tem acesso ao conteúdo personalizado de acordo com seu tipo de usuário.
+* 	RN03 - o usuário do aplicativo tem acesso ao conteúdo personalizado de acordo com seu tipo de usuário.
 * 	RN03 - O cidadão pode enviar feedback a qualquer momento pelo aplicativo.
 * 	RN04 - O aplicativo deve coletar feedback por meio de um formulário.
 * 	RN 05 - O sistema realiza uma validação prévia no formulário.
