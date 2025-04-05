@@ -239,6 +239,8 @@ TOTAL DE HORAS = R$ 37100,00
 
 ![](https://github.com/phcosta2/ColetaAgil/blob/main/gantttabela(1.0.0).png)
 
+> Por algum motivo não estava conseguindo inseria na tabela de custo nem de custo fixo, tive que calcular na calculadora e editar a imagem
+
 ![](https://github.com/phcosta2/ColetaAgil/blob/main/ganttgrafico(1.0.0).png)
 
 
@@ -247,4 +249,5 @@ TOTAL DE HORAS = R$ 37100,00
 ![](https://github.com/phcosta2/ColetaAgil/blob/main/SPRINT2(2.0.0).png)
 
 ![](https://github.com/phcosta2/ColetaAgil/blob/main/SPRINT3(1.0.0).png)
-> Quadro kanban sendo feito nesse exato momento, favor aguardar até as 18h
+
+![](https://github.com/phcosta2/ColetaAgil/blob/main/SPRINT4(1.0.0).png)
