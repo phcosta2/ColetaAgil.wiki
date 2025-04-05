@@ -197,21 +197,21 @@ TOTAL DE HORAS = R$ 44100,00
 
 |ID | Descrição | Probabilidade | Impacto | Importância |
 |-- | -- | -- |  -- |  -- |
-|Risco01 | Indisponibilidade do modelo | Baixa | Alta | Alta |
-|Risco02 | API estar em manutenção/indisponível | Baixa | Alta | Alta |
-|Risco03 | Indisponibilidade do aplicativo | Baixa | Alta | Alta |
-|Risco04 | Não terminar o projeto a tempo por falta de mão de obra  | Média | Alta | Alta |
-|Risco05 | Reestruturação de requisitos para aperfeiçoamento do projeto | Média | Média | Alta |
-|Risco06 | Necessidade de pesquisa para elaboração das entregas | Média | Média | Alta |
+|Risco01 | Indisponibilidade do modelo | Baixa | Alta | Média |
+|Risco02 | API estar em manutenção/indisponível | Baixa | Alta | Média|
+|Risco03 | Indisponibilidade do aplicativo | **Média** | **Alta** | **Alta** |
+|Risco04 | Não terminar o projeto a tempo por falta de mão de obra  | **Média** | **Alta** | **Alta** |
+|Risco05 | Reestruturação de requisitos para aperfeiçoamento do projeto | Média | Média | Média |
+|Risco06 | Necessidade de pesquisa para elaboração das entregas | Média | Média | Média|
 |Risco07 | Falta de adesão ao aplicativo para enviar feedbacks | Baixa | Média | Média |
-|Risco08 | Indisponibilidade de um membro do grupo | Baixa | Alta | Alta |
-|Risco09 | Não adesão do governo | Baixa | Alta | Alta |
+|Risco08 | Indisponibilidade de um membro do grupo | Baixa | Alta | Média |
+|Risco09 | Não adesão do governo | Baixa | Alta | Média |
 
 3. Planos de Mitigação e Contingência de Riscos
 
 |ID | Descrição | Ação de Mitigação (redução de probabilidade) | Ação de Mitigação (redução de impacto) | Ação de Contingência |
 |-- | -- | -- |  -- |   -- | 
-| Risco01 | Indisponibilidade do modelo | Verificação constante do estado do servidor | Realização de backups regularmente | - |
+| Risco01 | Indisponibilidade do modelo | Verificação constante do estado do modelo | Realização de backups regularmente | - |
 | Risco02 | API estar em manutenção/indisponível | Verificação constante do estado de funcionamento da API | - | - |
 | Risco03 | Indisponibilidade do aplicativo | Verificação constante do estado do aplicativo | Manter pelo menos 2 servidores com o código do aplicativo | Trocar o servidor sendo utilizado |
 | Risco04 | Não terminar o projeto a tempo por falta de mão de obra  | Contratar funcionários para elaboração do projeto | Usar métodos ágeis para fechamento das sprint em um determinado prazo | Renegociar o prazo de entrega |
