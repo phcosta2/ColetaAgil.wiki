@@ -165,7 +165,7 @@ PUC = (PA x DA )/36
 | Total |  |  |  | 26,5 
 
 > Consideração de Casos de Uso x Histórias de usuário para PUC:<br>
-> Para a HU01 foi utilizado os PUCS de UC01 e uma parte de UC02 = 20 horas<br>
+> Para a HU01 foi utilizado os PUCS de UC01 e uma parte de UC02<br>
 > Para a HU02 foi utilizado os PUCS referentes a UC03 e uma parte de UC02<br>
 > Para a HU03 foi utilizado os PUCS referentes a UC04<br>
 > Para a HU04 foi utilizado os PUCS referentes a UC05<br>
