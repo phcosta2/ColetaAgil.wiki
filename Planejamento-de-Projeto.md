@@ -44,7 +44,7 @@
 | **Tipos de interação** | O governo através de uma interface gráfica pode realizar uma coleta ou acompanhar uma já existente | Complexa | 3 |
 | **Regras de negócio** |RN03 - o usuário tem acesso ao conteúdo personalizado de acordo com seu tipo de usuário.<br> | Simples | 1 |
 | **Número de entidades manipuladas** | Governo e Aplicativo  | Média | 2 |
-| **Dados a serem lidos, criados, atualizados e excluídos (CRUD create, read, update e delete)** | leitura de dados passados pela API do gov.br | Média | 1 |
+| **Dados a serem lidos, criados, atualizados e excluídos (CRUD create, read, update e delete)** | leitura de dados passados pela API do gov.br | Simples | 1 |
 | **Pontos Totais** |  |  | 10 |
 
 | **Especificação** | **HU02 - Como governo, eu quero iniciar o fluxo de coleta de lixo pelo aplicativo para cumprir a regulação do país.** |**Tipo** | **Valor** |
@@ -62,6 +62,14 @@
 | **Número de entidades manipuladas** | Governo e Aplicativo  | Média | 2 |
 | **Dados a serem lidos, criados, atualizados e excluídos (CRUD create, read, update e delete)** | Escolher parêmtros de coletas suportados pelo aplicativo (Criar) | Média | 2 |
 | **Pontos Totais** |  |  | 10 |
+ -------------------------
+| **Especificação** | **UC01 - Acessar o aplicativo (Governo)** |**Tipo** | **Valor** |
+| -- | -- | -- | -- |
+| **Tipos de interação** | O governo através de uma interface gráfica acessa o aplicativo | Complexa | 3 |
+| **Regras de negócio** |RN03 - o usuário do aplicativo tem acesso ao conteúdo personalizado de acordo com seu tipo de usuário. | Simples | 1 |
+| **Número de entidades manipuladas** | Governo e Aplicativo  | Média | 2 |
+| **Dados a serem lidos, criados, atualizados e excluídos (CRUD create, read, update e delete)** | Leitura de dados sobre o usuário pela API gov.br | Simples | 1 |
+| **Pontos Totais** |  |  | 7 |
 
 
 2. Calcular o fator de ajuste levando em consideração as dimensões ambientais.
