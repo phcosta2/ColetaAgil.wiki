@@ -43,7 +43,7 @@
 | -- | -- | -- | -- |
 | **Tipos de interação** | O governo através de uma interface gráfica pode realizar uma coleta ou acompanhar uma já existente | Complexa | 3 |
 | **Regras de negócio** |RN03 - o usuário tem acesso ao conteúdo personalizado de acordo com seu tipo de usuário.<br> | Simples | 1 |
-| **Número de entidades manipuladas** | Governo e Aplicativo  | Média | 2 |
+| **Número de entidades manipuladas** | Governo | Simples | 1 |
 | **Dados a serem lidos, criados, atualizados e excluídos (CRUD create, read, update e delete)** | leitura de dados passados pela API do gov.br | Simples | 1 |
 | **Pontos Totais** |  |  | 10 |
 
@@ -68,57 +68,57 @@
 | -- | -- | -- | -- |
 | **Tipos de interação** | O governo através de uma interface gráfica acessa o aplicativo | Complexa | 3 |
 | **Regras de negócio** |RN02 – O sistema possui dois estados iniciais: Treinar modelo e acessar o aplicativo. <br>RN03 - o usuário do aplicativo tem acesso ao conteúdo personalizado de acordo com seu tipo de usuário. | Média | 2 |
-| **Número de entidades manipuladas** | Governo e Aplicativo  | Média | 2 |
+| **Número de entidades manipuladas** | Governo | Simples | 1 |
 | **Dados a serem lidos, criados, atualizados e excluídos (CRUD create, read, update e delete)** | Leitura de dados sobre o usuário pela API gov.br | Simples | 1 |
-| **Pontos Totais** |  |  | 8 |
+| **Pontos Totais** |  |  | 7 |
 
 | **Especificação** | **UC02 - Solicitar Coleta** |**Tipo** | **Valor** |
 | -- | -- | -- | -- |
 | **Tipos de interação** | O governo através de uma interface gráfica realiza a solicitação de coleta de lixo | Complexa | 3 |
 | **Regras de negócio** |RN01: O treinamento do modelo será interrompido imediatamente sempre que houver uma requisição de coleta do governo, priorizando a execução do fluxo de coleta antes de retomar o treinamento. <br> RN03 - o usuário do aplicativo tem acesso ao conteúdo personalizado de acordo com seu tipo de usuário. <br>RN07 – Mediante a realização de coleta deve ser preenchido um formulário. | Complexa | 3 |
-| **Número de entidades manipuladas** | Governo e Aplicativo  | Média | 2 |
+| **Número de entidades manipuladas** | Governo  | Simples | 1 |
 | **Dados a serem lidos, criados, atualizados e excluídos (CRUD create, read, update e delete)** | criação de dados pelo governo para enviar no formulário | Média | 2 |
-| **Pontos Totais** |  |  | 10 |
+| **Pontos Totais** |  |  | 9 |
 
 | **Especificação** | **UC03 - Compilar Parâmetros** |**Tipo** | **Valor** |
 | -- | -- | -- | -- |
 | **Tipos de interação** | O aplicativo se comunica através da rede os parâmetros para o modelo | Média| 2 |
 | **Regras de negócio** |RN09 - O aplicativo compila os parâmetros da coleta e envia esses dados para o modelo | Simples | 1 |
-| **Número de entidades manipuladas** | Governo , Aplicativo e Modelo  | Complexa | 3 |
+| **Número de entidades manipuladas** | Governo  | Simples | 1 |
 | **Dados a serem lidos, criados, atualizados e excluídos (CRUD create, read, update e delete)** | criação de dados pelo governo para enviar no formulário | Média | 2 |
-| **Pontos Totais** |  |  | 8 |
+| **Pontos Totais** |  |  | 6 |
 
 | **Especificação** | **UC04 - Mapear Rota** |**Tipo** | **Valor** |
 | -- | -- | -- | -- |
 | **Tipos de interação** | O Waze monta um mapa e enviar para o celular do condutor ter acesso (interface) | Complexa | 3 |
 | **Regras de negócio**| RN11 - O aplicativo envia uma notificação push para o celular do condutor, informando-o sobre a rota do Waze com o mapa renderizado. | Simples | 1 |
-| **Número de entidades manipuladas** | Coletor, Modelo, API (Waze), Waze  | Complexa | 3 |
+| **Número de entidades manipuladas** | Coletor  | Simples | 1 |
 | **Dados a serem lidos, criados, atualizados e excluídos (CRUD create, read, update e delete)** | criação de mapa  | Média | 2 |
-| **Pontos Totais** |  |  | 9 |
+| **Pontos Totais** |  |  | 7 |
 
 | **Especificação** | **UC05 - Informar rota de coleta** |**Tipo** | **Valor** |
 | -- | -- | -- | -- |
 | **Tipos de interação** | É enviado ao aplicativo através do Waze e sua API uma atualizção de status ao governo dos ponto que o caminhão passou (Interface)   | Complexa | 3 |
 | **Regras de negócio**| RN12 - Durante o percurso, o aplicativo acompanha a rota percorrida. | Simples | 1 |
-| **Número de entidades manipuladas** | Governo, Aplicativo , API (Waze), Waze  | Complexa | 3 |
+| **Número de entidades manipuladas** | Governo  | Simples | 1 |
 | **Dados a serem lidos, criados, atualizados e excluídos (CRUD create, read, update e delete)** | criação e atualização de caminho percorrido pelos coletores no aplicativo  | Complexa | 3 |
-| **Pontos Totais** |  |  | 10 |
+| **Pontos Totais** |  |  | 8 |
 
 | **Especificação** | **UC06 - Acessar o aplicativo (usuário comum)** |**Tipo** | **Valor** |
 | -- | -- | -- | -- |
 | **Tipos de interação** | O usuário através de uma interface gráfica acessa o aplicativo | Complexa | 3 |
 | **Regras de negócio** |RN02 – O sistema possui dois estados iniciais: Treinar modelo e acessar o aplicativo. <br>RN03 - o usuário do aplicativo tem acesso ao conteúdo personalizado de acordo com seu tipo de usuário. | Média | 2 |
-| **Número de entidades manipuladas** | Cidadão (Aplicativo) e Aplicativo  | Média | 2 |
+| **Número de entidades manipuladas** | Cidadão (Aplicativo) | Simples | 1 |
 | **Dados a serem lidos, criados, atualizados e excluídos (CRUD create, read, update e delete)** | Leitura de dados sobre o usuário pela API gov.br | Simples | 1 |
-| **Pontos Totais** |  |  | 8 |
+| **Pontos Totais** |  |  | 7 |
 
 | **Especificação** | **UC07 - Enviar Formulário** |**Tipo** | **Valor** |
 | -- | -- | -- | -- |
 | **Tipos de interação** | O usuário através de uma interface gráfica envia o formulário | Complexa | 3 |
 | **Regras de negócio** | RN03 - o usuário do aplicativo tem acesso ao conteúdo personalizado de acordo com seu tipo de usuário. <br> RN04 - O cidadão pode enviar feedback a qualquer momento pelo aplicativo. <br> RN05 - O aplicativo deve coletar feedback por meio de um formulário.| Complexa | 3 |
-| **Número de entidades manipuladas** | Cidadão (Aplicativo) e Aplicativo  | Média | 2 |
+| **Número de entidades manipuladas** | Cidadão (Aplicativo) | Simples | 1 |
 | **Dados a serem lidos, criados, atualizados e excluídos (CRUD create, read, update e delete)** | ciração de daos no formulário por parte do usuário| Média | 2 |
-| **Pontos Totais** |  |  | 10 |
+| **Pontos Totais** |  |  | 9 |
 
 2. Calcular o fator de ajuste levando em consideração as dimensões ambientais.
 
