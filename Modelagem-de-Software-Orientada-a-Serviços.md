@@ -160,16 +160,16 @@
 * 	RN01: O treinamento do modelo será interrompido imediatamente sempre que houver uma requisição de coleta do governo, priorizando a execução do fluxo de coleta antes de retomar o treinamento.
 * 	RN02 – O sistema possui dois estados iniciais: Treinar modelo e acessar o aplicativo.
 * 	RN03 - o usuário do aplicativo tem acesso ao conteúdo personalizado de acordo com seu tipo de usuário.
-* 	RN03 - O cidadão pode enviar feedback a qualquer momento pelo aplicativo.
-* 	RN04 - O aplicativo deve coletar feedback por meio de um formulário.
-* 	RN 05 - O sistema realiza uma validação prévia no formulário.
-* 	RN06 - O modelo deve classificar e incorporar os dados de feedback.
-* 	RN07 – Mediante a realização de coleta deve ser preenchido um formulário.
-* 	RN08 - aplicativo realiza uma validação preliminar dos dados inseridos no formulário.
-* 	RN09 - O aplicativo compila os parâmetros da coleta e envia esses dados para o modelo.
-* 	RN10 - O modelo se comunica com a API do Waze, enviando os dados da rota otimizada.
-* 	RN11 - O aplicativo envia uma notificação push para o celular do condutor, informando-o sobre a rota do Waze com o mapa renderizado.
-* 	RN12 - Durante o percurso, o aplicativo acompanha a rota percorrida.
+* 	RN04 - O cidadão pode enviar feedback a qualquer momento pelo aplicativo.
+* 	RN05 - O aplicativo deve coletar feedback por meio de um formulário.
+* 	RN06 - O sistema realiza uma validação prévia no formulário.
+* 	RN07 - O modelo deve classificar e incorporar os dados de feedback.
+* 	RN08 – Mediante a realização de coleta deve ser preenchido um formulário.
+* 	RN09 - aplicativo realiza uma validação preliminar dos dados inseridos no formulário.
+* 	RN10 - O aplicativo compila os parâmetros da coleta e envia esses dados para o modelo.
+* 	RN11 - O modelo se comunica com a API do Waze, enviando os dados da rota otimizada.
+* 	RN12 - O aplicativo envia uma notificação push para o celular do condutor, informando-o sobre a rota do Waze com o mapa renderizado.
+* 	RN13 - Durante o percurso, o aplicativo acompanha a rota percorrida.
 
 
 ### 6. Requisitos não funcionais
