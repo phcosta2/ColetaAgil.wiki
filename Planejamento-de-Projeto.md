@@ -34,6 +34,24 @@
 | **Critério 2** | **Quando** ele receber uma notificação de coleta de lixo em seu dispositivo |
 | **Critério 3** | **Então** o coletor condutor se deslocará na área tracejada e os demais coletores coletarão o lixo  |
 
+| **Criterios de Aceitação**| HU04 -  Como governo, eu quero acompanhar o status da coleta de lixo para assegurar que a coleta foi devidamente realizada. |
+| -- | -- | 
+| **Critério 1** | **Dado** eu acessei o aplicativo com minhas credenciais governamentais |
+| **Critério 2** | **Quando** eu selecionar a opção "Acompanhar Coleta". |
+| **Critério 3** | **Então** o aplicativo deverá exibir o status da coleta em andamento  |
+
+| **Criterios de Aceitação**| HU05 -  Como usuário do aplicativo eu acessar o aplicativo para contribuir com feedbacks sobre a coleta em minha região. |
+| -- | -- | 
+| **Critério 1** | **Dado** que sou um usuário comum com e acabei de abrir o aplicativo. |
+| **Critério 2** | **Quando** eu inserir minhas credenciais e acessar o aplicativo. |
+| **Critério 3** | **Então** eu devo ser redirecionado para a tela principal do aplicativo e devo ter a opção de " Enviar feedbacks"  |
+
+| **Criterios de Aceitação**| HU06 -  Como usuário do aplicativo, eu quero enviar um formulário preenchido para o aplicativo para que contribua na melhora continua da coleta em minha região. |
+| -- | -- | 
+| **Critério 1** | **Dado** que sou um usuário comum com e realizei o login no aplicativo |
+| **Critério 2** | **Quando** eu selecionar a opção "Enviar feedbacks". |
+| **Critério 3** | **Então** eu devo ser redirecionado para a tela de feedbacks e devo preencher e enviar o feedback  |
+
 
 ## 2. Estimativa de Complexidade
 
