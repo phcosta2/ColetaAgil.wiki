@@ -262,10 +262,10 @@ TOTAL DE HORAS = R$ 44800
 ![](https://github.com/phcosta2/ColetaAgil/blob/main/ganttgrafico(1.0.0).png)
 
 
-![](https://github.com/phcosta2/ColetaAgil/blob/main/SPRINT1(1.0.0).png)
+![](https://github.com/phcosta2/ColetaAgil/blob/main/SPRINT1(2.0.0).png)
 
-![](https://github.com/phcosta2/ColetaAgil/blob/main/SPRINT2(2.0.0).png)
+![](https://github.com/phcosta2/ColetaAgil/blob/main/SPRINT2(3.0.0).png)
 
-![](https://github.com/phcosta2/ColetaAgil/blob/main/SPRINT3(1.0.0).png)
+![](https://github.com/phcosta2/ColetaAgil/blob/main/SPRINT3(2.0.0).png)
 
 ![](https://github.com/phcosta2/ColetaAgil/blob/main/SPRINT4(1.0.0).png)
