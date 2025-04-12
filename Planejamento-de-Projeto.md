@@ -255,7 +255,7 @@ TOTAL DE HORAS = R$ 44800
 
 ## cronograma e o quadro kanban
 
-![](https://github.com/phcosta2/ColetaAgil/blob/main/gantttabela(3.0.0).png)
+![](https://github.com/phcosta2/ColetaAgil/blob/main/gantttabela(4.0.0).png)
 
 > Por algum motivo não estava conseguindo inserir na tabela de custo nem de custo fixo, tive que calcular na calculadora e editar a imagem
 
