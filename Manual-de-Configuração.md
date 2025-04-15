@@ -42,7 +42,7 @@ Na página inicial, cada alteração relacionada a imagens e fluxos será organi
 
 - `Entrega 1 (GP)/` - Contém os artefatos de cada versão do canva alterada até o presente momento.
 - `Entrega 3 (GP)/` - Contém os últimos artefatos de cada versão do planejamento de projeto (PUCS, Backlog, Cronograma, Quadro Kanban, Riscos).
-- `Entrega 4 (SW)/` - Contém os artefatos de cada versão de engenharia de software orientada a serviços alterada até o presente momento.
+- `Entrega 4 (SW)/` - Contém os artefatos de cada versão dda fase de modelagem alterada até o presente momento(ASIS, TOBE, Diagramas de casos de uso, tarefas, casos de uso, regras de negócio e requisitos não funcionais).
 - `README.md:` Contém uma breve descrição da finalidade deste repositório.
 
 ## 4. Regras para Controle de Mudanças e Versionamento dos IC's
