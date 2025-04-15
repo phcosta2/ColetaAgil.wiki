@@ -255,17 +255,17 @@ TOTAL DE HORAS = R$ 44800
 
 ## cronograma e o quadro kanban
 
-![](https://github.com/phcosta2/ColetaAgil/blob/main/gantttabela(4.0.0).png)
+![](https://github.com/phcosta2/ColetaAgil/blob/main/Entrega%203%20(GP)/gantttabela(4.0.0).png)
 
 > Por algum motivo não estava conseguindo inserir na tabela de custo nem de custo fixo, tive que calcular na calculadora e editar a imagem
 
-![](https://github.com/phcosta2/ColetaAgil/blob/main/ganttgrafico(1.0.0).png)
+![](https://github.com/phcosta2/ColetaAgil/blob/main/Entrega%203%20(GP)/ganttgrafico(1.0.0).png)
 
 
-![](https://github.com/phcosta2/ColetaAgil/blob/main/SPRINT1(2.0.0).png)
+![](https://github.com/phcosta2/ColetaAgil/blob/main/Entrega%203%20(GP)/SPRINT1(2.0.0).png)
 
-![](https://github.com/phcosta2/ColetaAgil/blob/main/SPRINT2(3.0.0).png)
+![](https://github.com/phcosta2/ColetaAgil/blob/main/Entrega%203%20(GP)/SPRINT2(3.0.0).png)
 
-![](https://github.com/phcosta2/ColetaAgil/blob/main/SPRINT3(3.0.0).png)
+![](https://github.com/phcosta2/ColetaAgil/blob/main/Entrega%203%20(GP)/SPRINT3(3.0.0).png)
 
-![](https://github.com/phcosta2/ColetaAgil/blob/main/SPRINT4(2.0.0).png)
+![](https://github.com/phcosta2/ColetaAgil/blob/main/Entrega%203%20(GP)/SPRINT4(2.0.0).png)
