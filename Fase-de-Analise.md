@@ -1,3 +1,10 @@
 > Página em manutenção.
 
 
+| **Operação Candidata** | **Modelo To Be** | **Casos de Uso** |
+| -- | -- | -- |
+| Obter Login através do gov.br. <br>Validar credenciais. <br>Obter informações do aplicativo. | Acessar o Aplicativo (Governo).<br>Acessar o aplicativo (usuário). | Acessar o Aplicativo (Governo).<br>Acessar o aplicativo (usuário).  |
+| Enviar formulário.<br>Validar formulário. | Solicitar Coleta. | Solicitar Coleta. |
+| Enviar mensagem para API do Waze mapear a rota | Mapear Rota. | Mapear Rota. |
+| Exibir rota de coleta. |Informar Rota de Coleta. | Informar Rota de Coleta. |
+| Receber Formulário. | Enviar formulário. | Enviar formulário. |
