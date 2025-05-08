@@ -28,41 +28,24 @@
 | Serviço de Gestão de Feedback        | - Receber formulário do cidadão<br>- Validar campos e contexto<br>- Tratar e categorizar os dados                                                                 | Formulário, Feedback                      | UC-09, TAREFA-10, TAREFA-12                |
 | Serviço de Aprendizado Contínuo      | - Treinar o modelo com novos dados<br>- Incorporar variáveis<br>- Gerenciar interrupções de treinamento                                                          | Modelo de otimização                      | TAREFA-11                                  |
 
+## 3. Classifique os serviços candidatos e apresente as camadas de serviços.
+
+![image](https://github.com/user-attachments/assets/88230ac4-ce58-4ae5-84c0-c9981f309c5a)
 
 
 
+## 4 Análise de Gaps - Serviços e Operações Candidatas
 
 
-## 3 Análise de Gaps - Serviços e Operações Candidatas
 
+| **Tipo de Gap**                           | **Descrição**                                                                                         | **Impacto**                               | **Serviço Relacionado**                    | **Recomendação**                                                               |
+|------------------------------------------|--------------------------------------------------------------------------------------------------------|-------------------------------------------|---------------------------------------------|---------------------------------------------------------------------------------|
+| Falta de orquestração                    | Não há um serviço que coordene o fluxo entre os demais (ex: entre coleta, geração de rota, mapeamento) | Fluxo fragmentado, difícil manutenção      | Todos (especialmente: Gestão de Coleta, Geração de Rota) | Criar um **serviço de orquestração** ou camada intermediária para orquestrar chamadas |
+| Validação de dados descentralizada       | A validação de formulários acontece de forma isolada                                                  | Inconsistência nas regras de negócio       | Gestão de Coleta, Gestão de Feedback       | Centralizar validação em componente compartilhado ou serviço auxiliar          |
+| Ausência de tratamento de falhas         | Falta de controle para falhas de APIs (ex: gov.br, Waze), login inválido, timeout                     | Baixa robustez e confiabilidade            | Autenticação e Identificação, Mapeamento de Rota | Implementar tratamento de exceções, fallback e logging                         |
+| Reaproveitamento de autenticação         | Cada serviço executa autenticação individual, sem gerenciamento de sessão                             | Redundância e risco de falhas              | Autenticação e Identificação                | Criar controle de sessão e autorização centralizada (JWT, OAuth, etc.)         |
+| Feedback isolado do modelo               | Feedbacks dos usuários não alimentam o modelo de forma automática                                     | Perda de valor do dado                     | Gestão de Feedback, Aprendizado Contínuo    | Integrar serviço de feedback com serviço de aprendizado                        |
+| Coleta sem loop de aprendizado           | Dados de coleta e execução não voltam para o modelo                                                   | Modelo desatualizado                       | Gestão de Coleta, Aprendizado Contínuo      | Criar integração direta entre coleta e aprendizado do modelo                   |
+| Ambiguidade na "atualização de status"   | A responsabilidade de atualizar o status da coleta está mal definida                                  | Falta de rastreabilidade clara             | Mapeamento de Rota, Gestão de Coleta        | Unificar controle de status em um único ponto de decisão                       |
+| Falta de serviços técnicos de apoio      | Logging, auditoria, cache, métricas não estão previstos                                               | Dificuldade de escalar e dar manutenção    | Todos                                       | Incluir camada de serviços utilitários (infra) como suporte                    |
 
-| **Tipo de Gap**                       | **Descrição**                                                                                          | **Impacto**                              | **Recomendação**                                                                 |
-|--------------------------------------|---------------------------------------------------------------------------------------------------------|------------------------------------------|----------------------------------------------------------------------------------|
-| Falta de orquestração central        | Nenhum serviço de orquestração geral (tipo *Controller* ou *Gateway*) foi definido.                    | Baixa escalabilidade e alto acoplamento. | Criar um serviço de orquestração para coordenar chamadas entre os serviços.     |
-| Validação de dados descentralizada   | A validação de formulários aparece pulverizada entre operações isoladas.                               | Inconsistência de regras de negócio.     | Centralizar em um **Serviço de Validação de Formulários**.                      |
-| Falta de feedback e tratamento de erros | Ausência de serviço para tratar erros de APIs, entradas inválidas e falhas no fluxo.                   | Sistema menos robusto e menos confiável. | Criar **Serviço de Tratamento de Erros e Monitoramento**.                       |
-| Duplicidade ou indefinição de serviços | "Interface de atualização de status" aparece em várias camadas sem definição clara de responsabilidade. | Ambiguidade e sobreposição de funções.   | Especificar papéis e integrar em um único serviço bem definido.                 |
-| Aprendizado contínuo subutilizado    | O modelo de aprendizado não está conectado a fontes de dados úteis como formulários e rotas.            | Menor qualidade de previsão e adaptação. | Integrar com coleta de dados reais para alimentar o modelo de forma dinâmica.   |
-| Falta de serviços utilitários        | Não há logging, autenticação interna entre serviços, cache ou fallback definidos.                      | Dificuldade de escalar e dar manutenção. | Criar **Serviços Utilitários** como logging, segurança, fallback, cache.        |
-| Integração com API sem fallback      | Falta de tratamento para falha na comunicação com API externa (Waze, gov.br).                          | Alto risco de interrupção do processo.   | Adicionar fallback e cache de dados para rotas ou autenticação.                 |
-
----
-
-## 📌 Exemplos de Gaps Mapeados
-
-| **Operação BPMN**                | **Gap**                                                                                      |
-|----------------------------------|-----------------------------------------------------------------------------------------------|
-| Enviar formulário                | Não está claro onde e como ocorre a validação dos dados enviados.                           |
-| Informar rota de coleta          | Não define como se integra com status e visualização.                                       |
-| Treinar modelo                   | Está isolado, sem vínculo com entrada de dados dos formulários ou execução real.            |
-| Receber formulário do cidadão    | Poderia ser unificado com tratamento e categorização em um mesmo serviço lógico.            |
-| Obter login / Validar credenciais| Falta controle de sessão, logout e tratamento de falhas na autenticação gov.br.            |
-
----
-
-## ✅ Recomendações Finais
-
-- **Criar serviços de suporte técnico**: logging, monitoramento, segurança e fallback.
-- **Separar melhor as responsabilidades dos serviços principais**.
-- **Definir uma camada de orquestração explícita** para coordenar os serviços e evitar acoplamento direto.
-- **Documentar contratos de serviço (input/output, regras, exceções)** para cada serviço candidato.
