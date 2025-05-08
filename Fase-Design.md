@@ -52,7 +52,7 @@ Retry automático: até 2x em falha de rede
 Rate limit: 10 requisições/minuto por IP
 
 ### 4. Diagrama de Realização
-Usuário → [POST /api/login] → API Gateway
-API Gateway → [Verifica gov.br] → API gov.br
-API gov.br → [Retorna dados] → API Gateway → Usuário (JWT + perfil)
+Usuário → [POST /api/login] → API Gateway<br>
+API Gateway → [Verifica gov.br] → API gov.br<br>
+API gov.br → [Retorna dados] → API Gateway → Usuário (JWT + perfil)<br>
 
