@@ -5,7 +5,7 @@
 
 ---
 
-## 🔐 Serviço: Autenticação e Identificação
+##  Serviço: Autenticação e Identificação
 
 ### 1. Esquemas de Mensagens
 
