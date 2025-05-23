@@ -15,6 +15,8 @@ Esta seção detalha as estratégias de teste utilizadas para validar os serviç
 ---
 ## 2. Manutenção de Serviços
 
+##  Serviço: Autenticação e Identificação
+
 **Operações Agregadas:**
 - Obter login via gov.br
 - Validar credenciais
@@ -30,15 +32,25 @@ Esta seção detalha as estratégias de teste utilizadas para validar os serviç
 - Tempo médio de resposta da autenticação
 
 **Alerta:**
-- Quando houver mais de 5 requisições com tempo de resposta acima de 500ms em sequência
+Mais de 5 requisições com resposta > 500ms em sequência
+
+Pico de latência acima de 800ms por mais de 1 minuto
+
+Falha no retorno do JWT em 5% das autenticações do dia
 
 **Incidente:**
-- API indisponível por mais de 5 minutos
+API indisponível por mais de 5 minutos
+
+Erros 500 recorrentes durante o login
+
+Falha na comunicação com a API do gov.br por 3 tentativas
 
 **Ações Corretivas:**
-- Reiniciar o serviço de autenticação
-- Verificar conexão e chave OAuth com gov.br
-- Consultar logs de fallback e autenticação
+Reiniciar o serviço de autenticação
+
+Verificar conexão e chave OAuth com gov.br
+
+Consultar logs de fallback e autenticação e aplicar mitigação
 ---
 
 ##  Serviço: Gestão de Coleta
@@ -59,15 +71,25 @@ Esta seção detalha as estratégias de teste utilizadas para validar os serviç
 - Tempo médio de processamento do formulário de coleta
 
 **Alerta:**
-- Quando 3 ou mais formulários válidos apresentarem resposta acima de 800ms em sequência
+3 ou mais formulários válidos com tempo > 800ms
+
+Aumento na taxa de erros de validação acima de 10%
+
+Formulário rejeitado por falha estrutural em dois ciclos
 
 **Incidente:**
-- Falha contínua no envio ou validação de formulários por mais de 10 minutos
+Falha contínua na submissão do formulário por mais de 10 minutos
+
+Dados não chegam ao serviço de roteirização
+
+Falha no empacotamento da mensagem para o modelo
 
 **Ações Corretivas:**
-- Verificar logs de entrada e respostas da API
-- Reavaliar regras de validação e conversão de parâmetros
-- Reiniciar serviço de coleta se necessário
+Verificar logs de entrada e resposta da API
+
+Reavaliar estrutura e regras de validação automática
+
+Reiniciar o serviço e testar caminho completo do fluxo
 
 ---
 
@@ -89,15 +111,25 @@ Esta seção detalha as estratégias de teste utilizadas para validar os serviç
 - Tempo médio de execução dos algoritmos de roteirização
 
 **Alerta:**
-- Quando 2 ou mais rotas consecutivas excederem o tempo de 1s de processamento
+2 ou mais rotas com tempo de geração > 1s
+
+Algoritmo retorna rota incompleta (≤ 2 pontos)
+
+Cache de rota expirando antes do esperado
 
 **Incidente:**
-- Algoritmo retorna rota nula, vazia ou com falha crítica de cálculo
+Algoritmo ACO+Tabu falha ou não retorna rota válida
+
+Dados de entrada incompletos (ex: sem coordenadas)
+
+API do Waze recusa entrada por formato incorreto
 
 **Ações Corretivas:**
-- Executar fallback com heurística básica
-- Revisar parâmetros de entrada e normalização
-- Verificar logs e reiniciar instância do serviço
+Executar fallback heurístico imediato
+
+Validar estrutura de entrada com log
+
+Reprocessar rota com parâmetros simplificados
 
 
 ---
@@ -119,16 +151,24 @@ Esta seção detalha as estratégias de teste utilizadas para validar os serviç
 - Frequência e pontualidade na atualização do status de coleta
 
 **Alerta:**
-- Falta de atualização em mais de 3 coletas consecutivas
-- Respostas acima de 1.5s em 5 ou mais chamadas em sequência
+Sem atualização de status em 3 coletas consecutivas
+
+5+ chamadas com resposta acima de 1.5s
+
+Ponto de coleta marcado como “pendente” por mais de 15 minutos
 
 **Incidente:**
-- Status da coleta não atualizado por mais de 5 minutos
+Status da coleta não atualizado em tempo real
 
+Falha no envio da rota para o condutor
+
+API do Waze retorna erro 400/500 em 2 tentativas
 **Ações Corretivas:**
-- Revalidar conectividade com a API do Waze
-- Verificar buffer de mensagens e sincronização
-- Ativar rota padrão e reiniciar serviço de mapeamento
+Revalidar conectividade com a API do Waze
+
+Reenviar rota armazenada via push
+
+Ativar fallback para rota padrão e alertar condutor
 
 
 ---
@@ -149,15 +189,25 @@ Esta seção detalha as estratégias de teste utilizadas para validar os serviç
 - Taxa de sucesso de submissão e processamento de feedbacks
 
 **Alerta:**
-- Quando a taxa de sucesso cair abaixo de 95% durante 30 minutos consecutivos
+Taxa de sucesso abaixo de 95% por 30 minutos
+
+Feedback com campos vazios chegando ao backend
+
+Falha no reconhecimento de palavras-chave no processamento
 
 **Incidente:**
-- Nenhum feedback processado ou salvo por mais de 1 hora
+Nenhum feedback processado em 1 hora
+
+Campos obrigatórios ausentes aceitos indevidamente
+
+Classificação automática retorna “erro” em 10% dos casos
 
 **Ações Corretivas:**
-- Verificar logs de entrada e persistência
-- Validar integridade do banco de dados de feedback
-- Reprocessar feedbacks em lote e reiniciar o serviço se necessário
+Verificar logs de entrada e regras de validação
+
+Reexecutar classificações em lote
+
+Atualizar dicionário de classificação automática
 
 ---
 
@@ -177,46 +227,49 @@ Esta seção detalha as estratégias de teste utilizadas para validar os serviç
 - Tempo de execução e conclusão dos ciclos de treinamento
 
 **Alerta:**
-- Quando dois ciclos consecutivos forem interrompidos antes da conclusão
+2 ciclos consecutivos interrompidos antes da conclusão
+
+Tempo de execução > 2x da média histórica
+
+Modelo processando dados desatualizados (>7 dias)
 
 **Incidente:**
-- Perda de dados de entrada ou falha ao iniciar processo de treinamento
+Perda de dados de entrada no meio do treinamento
+
+Falha na incorporação de novas variáveis
+
+Ciclo travado em estado intermediário por >2h
 
 **Ações Corretivas:**
-- Executar recuperação de backups e checkpoints
-- Revalidar variáveis e parâmetros de entrada
-- Reagendar e reiniciar o processo de treinamento
+Restaurar backup mais recente e retreinar
+
+Validar integridade dos dados e variáveis recebidas
+
+Reiniciar ciclo com parâmetros mínimos e monitorar
 
 ---
 
 
-## 📊 Monitoração de Atividades de Negócio – ColetaAgil
+##  Monitoração de Atividades de Negócio 
 
-Tem por objetivo monitorar o desempenho dos processos de negócio, avaliando as seguintes métricas:
-
----
-
-### Aumento da Eficiência após Adoção Governamental
-**Descrição:** Mede a variação na taxa de coletas concluídas com sucesso após a adesão do governo ao sistema ColetaAgil.  
-**Objetivo:** Avaliar o impacto institucional na operação e a melhoria na execução dos serviços públicos.
+###  Redução no Custo Operacional da Coleta
+**Descrição:** Mede a variação no custo médio por rota de coleta antes e depois da implementação do sistema.  
+**Objetivo:** Alinhar com a meta de reduzir os custos operacionais em 20% nos próximos 10 meses, conforme declarado no objetivo SMART do projeto.
 
 ---
 
-### Redução no Consumo de Combustível das Rotas
-**Descrição:** Analisa a economia de combustível obtida com o uso dos algoritmos de roteirização inteligente (ACO + busca tabu).  
-**Objetivo:** Demonstrar a eficiência logística gerada pela otimização das rotas de coleta.
+###  Redução da Ocorrência de Acúmulo de Resíduos em Pontos Críticos
+**Descrição:** Mede a frequência de ocorrências registradas por acúmulo de lixo em regiões historicamente problemáticas.  
+**Objetivo:** Avaliar a eficiência do sistema na mitigação de problemas de saúde pública e proliferação de doenças.
 
 ---
 
-### 3️⃣ Aumento na Satisfação do Cidadão
-**Descrição:** Avalia o índice médio de satisfação do usuário com o serviço de coleta, com base nos feedbacks recebidos via aplicativo.  
-**Objetivo:** Verificar a percepção de qualidade do serviço prestado e o engajamento da população.
-
-
----
-
-### 4️⃣ Aumento da Cobertura Urbana de Coletas
-**Descrição:** Mede a ampliação da área urbana atendida por coletas agendadas com o uso do sistema.  
-**Objetivo:** Avaliar o impacto do ColetaAgil na inclusão de regiões antes desassistidas.
+###  Redução na Contaminação de Lençóis Freáticos e Rios
+**Descrição:** Mede a quantidade de incidentes ambientais relacionados ao descarte incorreto ou excesso de resíduos sólidos urbanos.  
+**Objetivo:** Demonstrar o impacto ambiental positivo da coleta inteligente e planejada.
 
 ---
+
+###  Aumento da Eficiência das Rotas com IA
+**Descrição:** Avalia o percentual de rotas otimizadas que resultaram em menor tempo, menor custo e maior cobertura urbana.  
+**Objetivo:** Comprovar que o uso de IA (ACO + busca tabu) contribui para uma coleta mais eficiente e uma cidade mais limpa.
