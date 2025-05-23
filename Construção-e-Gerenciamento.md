@@ -41,7 +41,7 @@ Esta seção detalha as estratégias de teste utilizadas para validar os serviç
 - Consultar logs de fallback e autenticação
 ---
 
-## ♻️ Serviço: Gestão de Coleta
+##  Serviço: Gestão de Coleta
 
 **Operações Agregadas:**
 - Enviar formulário de coleta
@@ -71,7 +71,7 @@ Esta seção detalha as estratégias de teste utilizadas para validar os serviç
 
 ---
 
-## 🧠 Serviço: Geração de Rota
+##  Serviço: Geração de Rota
 
 **Operações Agregadas:**
 - Receber pacote de dados
@@ -102,7 +102,7 @@ Esta seção detalha as estratégias de teste utilizadas para validar os serviç
 
 ---
 
-## 🗺️ Serviço: Mapeamento de Rota
+##  Serviço: Mapeamento de Rota
 
 **Operações Agregadas:**
 - Solicitar rota à API do Waze
@@ -133,7 +133,7 @@ Esta seção detalha as estratégias de teste utilizadas para validar os serviç
 
 ---
 
-## 🗣️ Serviço: Gestão de Feedback
+##  Serviço: Gestão de Feedback
 
 **Operações Agregadas:**
 - Receber formulário do cidadão
@@ -161,7 +161,7 @@ Esta seção detalha as estratégias de teste utilizadas para validar os serviç
 
 ---
 
-## 🤖 Serviço: Aprendizado Contínuo
+##  Serviço: Aprendizado Contínuo
 
 **Operações Agregadas:**
 - Treinar o modelo com novos dados
