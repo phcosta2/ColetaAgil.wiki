@@ -186,3 +186,38 @@ Esta seção detalha as estratégias de teste utilizadas para validar os serviç
 - Executar recuperação de backups e checkpoints
 - Revalidar variáveis e parâmetros de entrada
 - Reagendar e reiniciar o processo de treinamento
+
+---
+
+
+🎯 Métrica de Negócio 1: Tempo Médio entre Solicitação e Execução da Coleta
+Descrição: Mede o intervalo de tempo entre o envio do formulário de solicitação de coleta pelo cidadão e a efetiva realização da coleta.
+Revista Núcleo do Conhecimento
++1
+Academia
++1
+
+Objetivo: Avaliar a eficiência operacional do sistema e a capacidade de resposta às demandas dos cidadãos.
+
+Meta Esperada: Reduzir o tempo médio para menos de 24 horas.
+
+📈 Métrica de Negócio 2: Taxa de Participação Cidadã no Envio de Feedbacks
+Descrição: Calcula o percentual de usuários ativos que enviam feedbacks sobre o serviço de coleta por meio do aplicativo.
+
+Objetivo: Mensurar o engajamento dos cidadãos e a efetividade dos canais de comunicação disponibilizados.
+
+Meta Esperada: Alcançar uma taxa de participação superior a 60%.
+
+🔄 Métrica de Negócio 3: Taxa de Sucesso na Geração de Rotas Otimizadas
+Descrição: Avalia o percentual de solicitações de coleta que resultam na geração bem-sucedida de rotas otimizadas pelo sistema.
+
+Objetivo: Verificar a eficácia dos algoritmos de otimização implementados e a integração com sistemas externos, como a API do Waze.
+
+Meta Esperada: Manter uma taxa de sucesso superior a 95%.
+
+🛠️ Métrica de Negócio 4: Disponibilidade do Sistema
+Descrição: Mede o tempo em que o sistema permanece operacional e acessível aos usuários, incluindo o aplicativo e os serviços de backend.
+
+Objetivo: Garantir a confiabilidade do sistema e minimizar interrupções no serviço.
+
+Meta Esperada: Manter uma disponibilidade igual ou superior a 99,5%.
