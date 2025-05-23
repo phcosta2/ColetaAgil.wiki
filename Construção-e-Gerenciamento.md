@@ -196,30 +196,27 @@ Tem por objetivo monitorar o desempenho dos processos de negócio, avaliando as 
 
 ---
 
-###  Métrica de Negócio 1: Tempo Médio entre Solicitação e Execução da Coleta
-**Descrição:** Mede o tempo entre o envio do formulário de solicitação de coleta e a realização da coleta.  
-**Objetivo:** Avaliar a eficiência operacional do sistema e o tempo de resposta à demanda do cidadão.  
-**Meta Esperada:** Reduzir o tempo médio para menos de 24 horas.
+### Aumento da Eficiência após Adoção Governamental
+**Descrição:** Mede a variação na taxa de coletas concluídas com sucesso após a adesão do governo ao sistema ColetaAgil.  
+**Objetivo:** Avaliar o impacto institucional na operação e a melhoria na execução dos serviços públicos.
 
 ---
 
-###  Métrica de Negócio 2: Taxa de Participação Cidadã no Envio de Feedbacks
-**Descrição:** Percentual de usuários ativos que enviam feedback por meio do aplicativo.  
-**Objetivo:** Mensurar o engajamento dos cidadãos e a usabilidade do sistema.  
-**Meta Esperada:** Alcançar uma taxa de participação superior a 60%.
+### Redução no Consumo de Combustível das Rotas
+**Descrição:** Analisa a economia de combustível obtida com o uso dos algoritmos de roteirização inteligente (ACO + busca tabu).  
+**Objetivo:** Demonstrar a eficiência logística gerada pela otimização das rotas de coleta.
 
 ---
 
-###  Métrica de Negócio 3: Taxa de Sucesso na Geração de Rotas Otimizadas
-**Descrição:** Percentual de solicitações de coleta que resultam na geração bem-sucedida de rotas otimizadas.  
-**Objetivo:** Verificar a eficácia dos algoritmos (ACO + busca tabu) e a integração com a API do Waze.  
-**Meta Esperada:** Manter uma taxa de sucesso superior a 95%.
+### 3️⃣ Aumento na Satisfação do Cidadão
+**Descrição:** Avalia o índice médio de satisfação do usuário com o serviço de coleta, com base nos feedbacks recebidos via aplicativo.  
+**Objetivo:** Verificar a percepção de qualidade do serviço prestado e o engajamento da população.
+
 
 ---
 
-###  Métrica de Negócio 4: Disponibilidade do Sistema
-**Descrição:** Mede a disponibilidade do sistema (aplicativo + backend) ao longo do tempo.  
-**Objetivo:** Assegurar alta confiabilidade e minimizar indisponibilidades.  
-**Meta Esperada:** Manter disponibilidade ≥ 99,5%.
+### 4️⃣ Aumento da Cobertura Urbana de Coletas
+**Descrição:** Mede a ampliação da área urbana atendida por coletas agendadas com o uso do sistema.  
+**Objetivo:** Avaliar o impacto do ColetaAgil na inclusão de regiões antes desassistidas.
 
 ---
