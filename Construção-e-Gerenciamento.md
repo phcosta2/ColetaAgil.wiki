@@ -15,60 +15,174 @@ Esta seção detalha as estratégias de teste utilizadas para validar os serviç
 ---
 ## 2. Manutenção de Serviços
 
-### Serviço: Autenticação e Identificação
-- **Operações**: Obter login via gov.br, Validar credenciais, Obter dados do usuário
-- **SLA**: Resposta em até 2 segundos; disponibilidade ≥ 99,5%
-- **Métrica**: Tempo médio de resposta da autenticação
-- **Alerta**: 10 ou mais requisições acima de 2s em sequência
-- **Incidente**: API indisponível por mais de 10 minutos
-- **Ações Corretivas**: Reiniciar serviço; revisar integração com gov.br
+**Operações Agregadas:**
+- Obter login via gov.br
+- Validar credenciais
+- Obter dados do usuário
+
+**Políticas e SLA:**
+- Tempo máximo de resposta: 500ms
+- Disponibilidade: 99,9%
+- Retry automático: até 2x em caso de falha de rede
+- Rate limit: 10 requisições/minuto por IP
+
+**Métrica Monitorada:**
+- Tempo médio de resposta da autenticação
+
+**Alerta:**
+- Quando houver mais de 5 requisições com tempo de resposta acima de 500ms em sequência
+
+**Incidente:**
+- API indisponível por mais de 5 minutos
+
+**Ações Corretivas:**
+- Reiniciar o serviço de autenticação
+- Verificar conexão e chave OAuth com gov.br
+- Consultar logs de fallback e autenticação
+---
+
+## ♻️ Serviço: Gestão de Coleta
+
+**Operações Agregadas:**
+- Enviar formulário de coleta
+- Validar formulário de coleta
+- Converter parâmetros
+- Empacotar e enviar para o modelo
+
+**Políticas e SLA:**
+- Tempo máximo de resposta: 800ms
+- Disponibilidade: 99,5%
+- Validação automática de campos obrigatórios
+- Retorno com `400 Bad Request` para campos inválidos
+
+**Métrica Monitorada:**
+- Tempo médio de processamento do formulário de coleta
+
+**Alerta:**
+- Quando 3 ou mais formulários válidos apresentarem resposta acima de 800ms em sequência
+
+**Incidente:**
+- Falha contínua no envio ou validação de formulários por mais de 10 minutos
+
+**Ações Corretivas:**
+- Verificar logs de entrada e respostas da API
+- Reavaliar regras de validação e conversão de parâmetros
+- Reiniciar serviço de coleta se necessário
 
 ---
 
-### Serviço: Gestão de Coleta
-- **Operações**: Enviar e validar formulário de coleta, Converter parâmetros, Empacotar e enviar ao modelo
-- **SLA**: Processamento total da solicitação em até 3s
-- **Métrica**: Taxa de erros na submissão de formulários
-- **Alerta**: Mais de 5% de formulários com falha de envio em 1 hora
-- **Incidente**: Falha geral de envio por mais de 15 minutos
-- **Ações Corretivas**: Revalidar regras de negócio; monitorar logs e filas
+## 🧠 Serviço: Geração de Rota
+
+**Operações Agregadas:**
+- Receber pacote de dados
+- Interpretar parâmetros
+- Executar algoritmos de otimização (ACO + Busca Tabu)
+- Comunicar rota à API do Waze
+
+**Políticas e SLA:**
+- Tempo máximo de resposta: 1 segundo
+- Algoritmo principal: ACO + Busca Tabu
+- Disponibilidade: 99,9%
+- Cache de rotas por 10 minutos
+
+**Métrica Monitorada:**
+- Tempo médio de execução dos algoritmos de roteirização
+
+**Alerta:**
+- Quando 2 ou mais rotas consecutivas excederem o tempo de 1s de processamento
+
+**Incidente:**
+- Algoritmo retorna rota nula, vazia ou com falha crítica de cálculo
+
+**Ações Corretivas:**
+- Executar fallback com heurística básica
+- Revisar parâmetros de entrada e normalização
+- Verificar logs e reiniciar instância do serviço
+
 
 ---
 
-### Serviço: Geração de Rota
-- **Operações**: Executar ACO + busca tabu, Interpretar parâmetros, Enviar para Waze
-- **SLA**: Geração de rota em até 5s; precisão mínima 90%
-- **Métrica**: Tempo de execução dos algoritmos
-- **Alerta**: 3 rotas consecutivas fora do padrão esperado
-- **Incidente**: Algoritmo retorna rota nula ou inválida
-- **Ações Corretivas**: Reajustar pesos do modelo; executar fallback com heurística simples
+## 🗺️ Serviço: Mapeamento de Rota
+
+**Operações Agregadas:**
+- Solicitar rota à API do Waze
+- Exibir mapa para o condutor
+- Atualizar status da coleta em tempo real
+
+**Políticas e SLA:**
+- Integração com API externa do Waze
+- Tempo máximo de resposta: 1.5 segundos
+- Envio de push notification ao condutor
+- Fallback para rota padrão em caso de falha na API
+
+**Métrica Monitorada:**
+- Frequência e pontualidade na atualização do status de coleta
+
+**Alerta:**
+- Falta de atualização em mais de 3 coletas consecutivas
+- Respostas acima de 1.5s em 5 ou mais chamadas em sequência
+
+**Incidente:**
+- Status da coleta não atualizado por mais de 5 minutos
+
+**Ações Corretivas:**
+- Revalidar conectividade com a API do Waze
+- Verificar buffer de mensagens e sincronização
+- Ativar rota padrão e reiniciar serviço de mapeamento
+
 
 ---
 
-### Serviço: Mapeamento de Rota
-- **Operações**: Solicitar rota ao Waze, Exibir mapa ao condutor, Atualizar status da coleta
-- **SLA**: Atualização de status a cada 10s; tempo máximo de mapa < 1,5s
-- **Métrica**: Frequência de atualização por coleta
-- **Alerta**: Falta de atualização em mais de 3 coletas seguidas
-- **Incidente**: Status desatualizado por mais de 5 minutos
-- **Ações Corretivas**: Sincronizar cache local; reiniciar comunicação com Waze
+## 🗣️ Serviço: Gestão de Feedback
+
+**Operações Agregadas:**
+- Receber formulário do cidadão
+- Validar campos e contexto
+- Tratar e categorizar os dados
+
+**Políticas e SLA:**
+- Tempo de resposta: inferior a 500ms
+- Classificação automática por palavras-chave
+- Tolerância a erros leves de preenchimento
+
+**Métrica Monitorada:**
+- Taxa de sucesso de submissão e processamento de feedbacks
+
+**Alerta:**
+- Quando a taxa de sucesso cair abaixo de 95% durante 30 minutos consecutivos
+
+**Incidente:**
+- Nenhum feedback processado ou salvo por mais de 1 hora
+
+**Ações Corretivas:**
+- Verificar logs de entrada e persistência
+- Validar integridade do banco de dados de feedback
+- Reprocessar feedbacks em lote e reiniciar o serviço se necessário
 
 ---
 
-### Serviço: Gestão de Feedback
-- **Operações**: Receber formulário, Validar, Categorizar dados
-- **SLA**: Processamento da avaliação ≤ 2s; taxa de aceitação mínima de 97%
-- **Métrica**: Percentual de feedbacks salvos com sucesso
-- **Alerta**: Queda abaixo de 95% de sucesso por mais de 30min
-- **Incidente**: Nenhum feedback salvo em 1h
-- **Ações Corretivas**: Verificar persistência e logs; notificar equipe de dados
+## 🤖 Serviço: Aprendizado Contínuo
 
----
+**Operações Agregadas:**
+- Treinar o modelo com novos dados
+- Incorporar variáveis
+- Gerenciar interrupções de treinamento
 
-### Serviço: Aprendizado Contínuo
-- **Operações**: Treinar modelo, Incorporar variáveis, Gerenciar interrupções
-- **SLA**: Treinamento programado concluído em 24h; integridade dos dados ≥ 99%
-- **Métrica**: Tempo de execução de ciclos de treinamento
-- **Alerta**: Interrupções inesperadas em 2 ciclos consecutivos
-- **Incidente**: Perda de dados de treinamento ou rollback
-- **Ações Corretivas**: Executar backup; reiniciar rotina com parâmetros mínimos
+**Políticas e SLA:**
+- Execução assíncrona dos ciclos de treinamento
+- Tolerância a interrupções programadas ou emergenciais
+- Atualização incremental contínua baseada em dados de coleta e feedback
+
+**Métrica Monitorada:**
+- Tempo de execução e conclusão dos ciclos de treinamento
+
+**Alerta:**
+- Quando dois ciclos consecutivos forem interrompidos antes da conclusão
+
+**Incidente:**
+- Perda de dados de entrada ou falha ao iniciar processo de treinamento
+
+**Ações Corretivas:**
+- Executar recuperação de backups e checkpoints
+- Revalidar variáveis e parâmetros de entrada
+- Reagendar e reiniciar o processo de treinamento
